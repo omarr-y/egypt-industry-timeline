@@ -1,7 +1,65 @@
 {
- "updated": "2026-11-28",
- "count": 332,
+ "updated": "2026-11-30",
+ "count": 338,
  "items": [
+  {
+   "id": "n-556a2676ce87",
+   "date": "2026-11-30",
+   "title": "Rebar averages EGP 41,000/t; Ezz lengths at EGP 40,850",
+   "summary": "Ex-factory steel averaged about EGP 41,000/t on 30 Nov, with Ezz Steel at EGP 40,850 for lengths and smaller mills at EGP 35,700–36,100 (per Youm7). Ezz is slightly below the EGP 41,000–41,390 quoted on 23 Nov, so input costs for state-funded projects are flat.",
+   "figure": "EGP 41,000/t",
+   "category": "construction",
+   "sectors": [
+    "steel",
+    "building materials"
+   ],
+   "source": "News Minimalist (citing Youm7)",
+   "url": "https://www.newsminimalist.com/articles/egyptian-steel-prices-hold-steady-at-41000-pounds-per-ton-1bb6cde9",
+   "addedAt": "2026-11-30"
+  },
+  {
+   "id": "n-d5061700f259",
+   "date": "2026-11-28",
+   "title": "Finance and industry ministries to launch local-products support initiative",
+   "summary": "Finance Minister Kouchouk said a joint initiative with the Ministry of Industry will soon offer technical and marketing support to local products; no budget figure was given. Watch for its cost and whether it runs through tax or spending.",
+   "figure": "",
+   "category": "policy",
+   "sectors": [
+    "manufacturing"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/11/28/egypt-to-launch-initiative-to-boost-local-products-across-sectors/",
+   "addedAt": "2026-11-30"
+  },
+  {
+   "id": "n-aaaf84f4e2f0",
+   "date": "2026-11-28",
+   "title": "Beni Suef compressor plant targets 1.5m units a year",
+   "summary": "Madbouly toured El Araby–Rechi's Compra air-conditioner compressor plant in Beni Suef: phase 1 makes 1.5m compressors a year (20% for export), rising to 4.5m in phase 2 (38% exported). It localises a key imported component, easing the import bill for the appliance industry.",
+   "figure": "1.5m→4.5m units/yr",
+   "category": "investment",
+   "sectors": [
+    "home appliances",
+    "electrical equipment"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/11/28/madbouly-tours-beni-suef-factories-and-high-speed-rail-station/",
+   "addedAt": "2026-11-30"
+  },
+  {
+   "id": "n-a2417457f825",
+   "date": "2026-11-28",
+   "title": "Rostom: non-oil manufacturing grew 9% in FY2025/26",
+   "summary": "Planning Minister Rostom said non-petroleum manufacturing grew 9% in FY2025/26, when GDP grew 5.1%, and manufacturing, trade and ICT made up about 48% of growth. That makes manufacturing a main driver of the tax base under the 2027–2030 transformation programme.",
+   "figure": "+9% (FY2025/26)",
+   "category": "pmi",
+   "sectors": [
+    "manufacturing"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/11/28/egypt-moves-from-economic-stabilisation-to-comprehensive-transformation/",
+   "addedAt": "2026-11-30"
+  },
   {
    "id": "n-e44b8b682faf",
    "date": "2026-11-27",
@@ -86,6 +144,22 @@
    "source": "Amwal Al Ghad",
    "url": "https://en.amwalalghad.com/egypt-eases-terms-of-15-industrial-financing-initiative-adds-working-capital/",
    "addedAt": "2026-11-27"
+  },
+  {
+   "id": "n-20c7382b5899",
+   "date": "2026-11-25",
+   "title": "Chemical and fertiliser exports to Türkiye up 20% to $1.025bn",
+   "summary": "Chemical and fertiliser exports to Türkiye rose 20% to $1.025bn in 9M 2026 (from $857m), making it the sector's largest single market at about 11% of sector exports; petrochemicals led with $351m.",
+   "figure": "$1.025bn, +20%",
+   "category": "trade",
+   "sectors": [
+    "chemicals",
+    "fertilisers",
+    "petrochemicals"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/11/25/egypts-chemical-fertiliser-exports-to-turkiye-rise-20-to-1-025bn-in-9m-2026/",
+   "addedAt": "2026-11-30"
   },
   {
    "id": "n-0f69bc021b91",
@@ -305,6 +379,20 @@
    "source": "Daily News Egypt",
    "url": "https://dailynewsegypt.com/2026/11/22/egypt-targets-deeper-local-manufacturing-auto-parts-production-under-national-automotive-programme/",
    "addedAt": "2026-11-23"
+  },
+  {
+   "id": "n-56f352b2e559",
+   "date": "2026-11-22",
+   "title": "Al Qamzi starts Eastshire phase-one handovers in New Cairo",
+   "summary": "Al Qamzi Developments began handing over phase 1 of its 26-acre Eastshire project in New Cairo, with phase 2 due in Q1 2027 and full delivery in 2027. On-time delivery is a test of developers' cash flow under long instalment plans.",
+   "figure": "26 acres",
+   "category": "construction",
+   "sectors": [
+    "real estate"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/11/22/al-qamzi-begins-eastshires-first-phase-handovers-signs-asset-management-deal-with-eltizam-egypt/",
+   "addedAt": "2026-11-30"
   },
   {
    "id": "n-416c6e539b6b",
