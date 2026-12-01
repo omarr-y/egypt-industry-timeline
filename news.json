@@ -1,7 +1,36 @@
 {
- "updated": "2026-11-30",
- "count": 338,
+ "updated": "2026-12-01",
+ "count": 340,
  "items": [
+  {
+   "id": "n-fc23ba7bc261",
+   "date": "2026-11-30",
+   "title": "Mortgage finance up 40.7% to EGP 35.3bn in eight months",
+   "summary": "FRA data show new mortgage lending reached EGP 35.3bn in January–August 2026, up 40.7% from EGP 25.1bn a year earlier, while refinancing nearly doubled to EGP 4.4bn. Faster mortgage growth supports housing demand and could ease developers' reliance on long instalment plans.",
+   "figure": "+40.7%",
+   "category": "construction",
+   "sectors": [
+    "real estate",
+    "housing"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/11/30/mortgage-finance-up-40-7-this-year-as-fra-opens-first-sector-conference/",
+   "addedAt": "2026-12-01"
+  },
+  {
+   "id": "n-ae38bf28d2bd",
+   "date": "2026-11-30",
+   "title": "EU delays scrap export decision; Egypt imported 2.12 Mt in H1",
+   "summary": "The European Commission pushed to end-2026 its decision on which non-OECD countries may keep receiving EU scrap, with restrictions due from 21 May 2027. Egypt imported 2.12 million tonnes of EU scrap in H1 2026 (+59.7% y/y), so a cut-off would raise input costs for steelmakers and threaten planned capacity additions.",
+   "figure": "2.12 Mt",
+   "category": "policy",
+   "sectors": [
+    "steel"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/industry/2026/11/30/eu-delays-scrap-export-decision-as-egypt-seeks-to-protect-steel-industry-supplies/",
+   "addedAt": "2026-12-01"
+  },
   {
    "id": "n-556a2676ce87",
    "date": "2026-11-30",
