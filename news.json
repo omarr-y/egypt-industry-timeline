@@ -1,7 +1,95 @@
 {
- "updated": "2026-12-01",
- "count": 340,
+ "updated": "2026-12-02",
+ "count": 350,
  "items": [
+  {
+   "id": "n-a4d697bb24c9",
+   "date": "2026-12-01",
+   "title": "EU adds Damietta and Abu Qir to carbon-scheme transshipment list",
+   "summary": "From 10 December, voyages via Damietta and Abu Qir will be treated as EU ETS transshipment calls, joining East Port Said. This raises shipping carbon costs on routes through these ports and is part of the EU carbon regime exporters must price in.",
+   "figure": "From 10 Dec",
+   "category": "trade",
+   "sectors": [
+    "shipping",
+    "ports"
+   ],
+   "source": "EnterpriseAM",
+   "url": "https://enterpriseam.com/egypt/2026/12/01/brussels-adds-damietta-and-abu-qir-to-eu-carbon-scheme-transshipment-list/",
+   "addedAt": "2026-12-02"
+  },
+  {
+   "id": "n-83e86ca909b7",
+   "date": "2026-12-01",
+   "title": "NBE and Ajman Bank lend EGP 15.5bn for Horizon's SA'ADA New Cairo",
+   "summary": "National Bank of Egypt and Ajman Bank signed EGP 15.5bn (about $280m) financing for Horizon Egypt's 367-feddan SA'ADA project, targeting 67% construction completion within three years. Large bank-financed construction signals state-bank credit flowing to real estate.",
+   "figure": "EGP 15.5bn",
+   "category": "construction",
+   "sectors": [
+    "real estate",
+    "finance"
+   ],
+   "source": "GlobeNewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3413152/0/en/ajman-bank-and-the-national-bank-of-egypt-sign-egp-15-5-billion-financing-agreement-with-horizon-egypt-for-sa-ada-new-cairo.html",
+   "addedAt": "2026-12-02"
+  },
+  {
+   "id": "n-24648e1d8d72",
+   "date": "2026-12-01",
+   "title": "Garment exports projected to exceed $4bn in 2026",
+   "summary": "Garment exports are expected to top $4bn in 2026 versus about $3.4bn in 2025, after 19% growth in Q3; a mission of 30 garment firms heads to Kenya. Interest from Turkish factories looking to produce in Egypt adds upside for export receipts.",
+   "figure": ">$4bn",
+   "category": "trade",
+   "sectors": [
+    "textiles",
+    "apparel"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/01/egypts-garment-exports-projected-to-surpass-4bn-in-2026/",
+   "addedAt": "2026-12-02"
+  },
+  {
+   "id": "n-1e63c0b37fd2",
+   "date": "2026-12-01",
+   "title": "Manufactured and semi-manufactured exports reach $41.8bn in FY2025/26",
+   "summary": "Cabinet data show manufactured and semi-manufactured exports rose 28.2% to $41.8bn in FY2025/26 (manufactured $29.3bn, semi-manufactured $12.5bn) within total exports of $54.2bn. Industrial goods now carry most of the export push, which matters for the FX outlook and the IMF-projected narrowing of the trade deficit.",
+   "figure": "$41.8bn (+28.2%)",
+   "category": "trade",
+   "sectors": [
+    "manufacturing"
+   ],
+   "source": "Ecofin Agency",
+   "url": "https://www.ecofinagency.com/news/0112-61355-egypt-industrial-exports-reach-41-8-billion-in-2025/2026",
+   "addedAt": "2026-12-02"
+  },
+  {
+   "id": "n-1573b5cc6eac",
+   "date": "2026-12-01",
+   "title": "Everest Properties plans EGP 10bn for two New Cairo office projects",
+   "summary": "Everest Properties will invest over EGP 10bn in Bureau 59 and Bureau 57, about 38,000 sqm of offices in New Cairo. It adds to developer pipelines shifting toward commercial and office space.",
+   "figure": "EGP 10bn",
+   "category": "construction",
+   "sectors": [
+    "real estate"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/01/everest-properties-plans-egp-10bn-investment-in-two-new-cairo-office-developments/",
+   "addedAt": "2026-12-02"
+  },
+  {
+   "id": "n-0b72c360b652",
+   "date": "2026-12-01",
+   "title": "Eight sectors including textiles and pharma prioritised for investment promotion",
+   "summary": "The investment strategy narrowed 13 key sectors to eight ready for immediate promotion, including textiles and pharmaceuticals, alongside Companies Law amendments and faster electronic company formation (1–2 days). Import substitution is a target: railway-car imports alone exceed $700m.",
+   "figure": "8 sectors",
+   "category": "policy",
+   "sectors": [
+    "textiles",
+    "pharmaceuticals"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/01/egypt-identifies-eight-sectors-for-immediate-investment-promotion/",
+   "addedAt": "2026-12-02"
+  },
   {
    "id": "n-fc23ba7bc261",
    "date": "2026-11-30",
@@ -16,6 +104,37 @@
    "source": "Daily News Egypt",
    "url": "https://dailynewsegypt.com/2026/11/30/mortgage-finance-up-40-7-this-year-as-fra-opens-first-sector-conference/",
    "addedAt": "2026-12-01"
+  },
+  {
+   "id": "n-d89ecc9e3150",
+   "date": "2026-11-30",
+   "title": "Minister Farid ties export support to exporters' sales growth",
+   "summary": "The minister said export support will be linked to growth in exporters' sales, with Africa, Latin America and Australia named as target markets; no figures were given. Performance-linked rebates would tighten the fiscal return on export-support spending.",
+   "figure": "",
+   "category": "trade",
+   "sectors": [
+    "exports"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/11/30/farid-ties-egyptian-export-support-to-sales-growth-in-push-for-new-markets/",
+   "addedAt": "2026-12-02"
+  },
+  {
+   "id": "n-c9cd6ceeb6af",
+   "date": "2026-11-30",
+   "title": "EOS board approves 373 new standards to lift industrial quality",
+   "summary": "The Egyptian Organization for Standardization approved 373 standards (145 chemicals, 133 metrology, 58 engineering, 25 food, 12 textiles) to align products with export-market requirements. Better standards compliance lowers technical barriers facing manufactured exports.",
+   "figure": "373 standards",
+   "category": "policy",
+   "sectors": [
+    "chemicals",
+    "engineering",
+    "food",
+    "textiles"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/11/30/egypt-approves-373-standards-to-improve-industrial-quality-boost-exports/",
+   "addedAt": "2026-12-02"
   },
   {
    "id": "n-ae38bf28d2bd",
@@ -45,6 +164,37 @@
    "source": "News Minimalist (citing Youm7)",
    "url": "https://www.newsminimalist.com/articles/egyptian-steel-prices-hold-steady-at-41000-pounds-per-ton-1bb6cde9",
    "addedAt": "2026-11-30"
+  },
+  {
+   "id": "n-1153b280e521",
+   "date": "2026-11-30",
+   "title": "Exports to US jump 28.8% to $273.4m in August",
+   "summary": "CAPMAS data show exports to the US rose 28.8% y/y to $273.4m in August 2026, led by apparel (non-knitted $76.3m, knitted about $67.3m) and a surge in electrical machinery. Apparel remains the main channel for manufactured exports to the US market.",
+   "figure": "$273.4m (+28.8%)",
+   "category": "trade",
+   "sectors": [
+    "textiles",
+    "apparel",
+    "electrical equipment"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/middle-east/egypt/2026/11/30/egypts-exports-to-us-surge-28-8-to-273-4mn-in-august/",
+   "addedAt": "2026-12-02"
+  },
+  {
+   "id": "n-4e94c6d729fa",
+   "date": "2026-11-29",
+   "title": "Industrial production index rises 1.4% in September 2026",
+   "summary": "CAPMAS's manufacturing and extractive industries index rose 1.4% in September 2026, with the motor vehicles index up 29.33% to 551.06 points from 426.09 in August. This follows a 4.5% rise in August after July's 9.6% drop.",
+   "figure": "+1.4%",
+   "category": "pmi",
+   "sectors": [
+    "manufacturing",
+    "automotive"
+   ],
+   "source": "Business Today (via PressBee)",
+   "url": "https://eng.pressbee.net/show4991901.html",
+   "addedAt": "2026-12-02"
   },
   {
    "id": "n-d5061700f259",
