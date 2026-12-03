@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-02",
- "count": 350,
+ "updated": "2026-12-03",
+ "count": 355,
  "items": [
+  {
+   "id": "n-9f89f9934639",
+   "date": "2026-12-03",
+   "title": "TMG to build three hotels on former NDP Tahrir plot",
+   "summary": "Talaat Moustafa Group will build three hotels with more than 1,800 rooms on the old NDP site with the Sovereign Fund of Egypt, targeting over $1bn of investment; Samcrete takes a 25-year usufruct on the old Trade Ministry HQ. Part of the state's monetisation of public assets via the sovereign fund.",
+   "figure": ">$1bn",
+   "category": "construction",
+   "sectors": [
+    "real estate",
+    "hotels"
+   ],
+   "source": "Enterprise",
+   "url": "https://enterpriseam.com/egypt/2026/12/03/talaat-moustafa-to-build-three-hotels-on-ndps-old-tahrir-plot-samcrete-takes-25-year-usufruct-over-the-old-trade-ministry-hq-in-garden-city/",
+   "addedAt": "2026-12-03"
+  },
+  {
+   "id": "n-07914d6c5f15",
+   "date": "2026-12-02",
+   "title": "Prometeon advances $550m Alexandria tyre plant expansion",
+   "summary": "Prometeon plans a $550m new tyre factory in Amreya, Alexandria, adding 1.5m tyres a year and lifting capacity to 2.6m from about 1.1m. Nearly 70% of current output is exported, so the expansion is a direct boost to manufactured exports and FX earnings.",
+   "figure": "$550m",
+   "category": "investment",
+   "sectors": [
+    "automotive",
+    "tyres"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/industry/2026/12/02/prometeon-advances-550mn-alexandria-expansion-to-more-than-double-tyre-production/",
+   "addedAt": "2026-12-03"
+  },
   {
    "id": "n-a4d697bb24c9",
    "date": "2026-12-01",
@@ -166,6 +196,20 @@
    "addedAt": "2026-11-30"
   },
   {
+   "id": "n-2fdc1a85f5ef",
+   "date": "2026-11-30",
+   "title": "HDB raises Genedy Construction credit facilities to EGP 1.1bn",
+   "summary": "Housing & Development Bank lifted total credit lines to contractor Genedy Construction to EGP 1.1bn; Genedy targets EGP 4.5bn revenue in 2026 versus about EGP 3bn in 2025. Signals bank credit flowing to mid-sized contractors despite the state's tighter spending.",
+   "figure": "EGP 1.1bn",
+   "category": "construction",
+   "sectors": [
+    "contractors"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/banks/2026/11/30/housing-development-bank-raises-genedy-construction-credit-facilities-to-egp-1-1bn/",
+   "addedAt": "2026-12-03"
+  },
+  {
    "id": "n-1153b280e521",
    "date": "2026-11-30",
    "title": "Exports to US jump 28.8% to $273.4m in August",
@@ -281,6 +325,36 @@
    "source": "Egy Gate News",
    "url": "https://www.egygatenews.com/2026/11/malaaz-developments-invests-egp-1.html",
    "addedAt": "2026-11-27"
+  },
+  {
+   "id": "n-ba04442937c3",
+   "date": "2026-11-26",
+   "title": "Companies law rules amended; industrial firms may issue bonds earlier",
+   "summary": "48 amendments to the executive regulations of Companies Law 159/1981 let industrial, tourism, agricultural and renewable firms issue bonds before full paid-up capital and open a route for about 1.2m sole proprietorships to incorporate. Widens non-bank financing for manufacturers and could enlarge the formal tax base.",
+   "figure": "48 amendments",
+   "category": "policy",
+   "sectors": [
+    "manufacturing",
+    "finance"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/business/2026/11/26/egypt-rewrites-corporate-rules-to-unlock-private-capital/",
+   "addedAt": "2026-12-03"
+  },
+  {
+   "id": "n-b8c4af2aa162",
+   "date": "2026-11-26",
+   "title": "Orascom Construction closes OCI deal, issuing 97.2m new shares",
+   "summary": "Orascom Construction completed its acquisition of OCI Rembrandt Holdings, paid with 97.2m new shares, equal to 47% of the enlarged company. Creates a larger infrastructure and investment group around Egypt's biggest listed contractor.",
+   "figure": "97.2m shares (47%)",
+   "category": "construction",
+   "sectors": [
+    "contractors",
+    "infrastructure"
+   ],
+   "source": "Enterprise",
+   "url": "https://enterpriseam.com/egypt/2026/11/26/nassef-sawiris-gets-his-infrastructure-investment-giant-as-orascom-closes-oci-deal/",
+   "addedAt": "2026-12-03"
   },
   {
    "id": "n-5f8049d3b382",
