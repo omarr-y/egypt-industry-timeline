@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-03",
- "count": 355,
+ "updated": "2026-12-04",
+ "count": 362,
  "items": [
+  {
+   "id": "n-e2a69aeb3f4b",
+   "date": "2026-12-03",
+   "title": "Madbouly meets exporters: EGP 48bn support budget, arrears cleared in two years",
+   "summary": "Madbouly, Kouchouk and Farid met leading exporters; over EGP 80bn has been paid to exporters in six years, EGP 48bn is budgeted in FY2026/27 and arrears are to be cleared within two years. Food exports grew 15% and engineering 10%; exporters asked for an assessment of the new support programme by next June.",
+   "figure": "EGP 48bn (FY2026/27)",
+   "category": "trade",
+   "sectors": [
+    "exports",
+    "food processing",
+    "engineering"
+   ],
+   "source": "Egyptian Gazette",
+   "url": "https://egyptian-gazette.com/egypt/madbouly-discusses-export-targets-support-measures-with-leading-exporters/",
+   "addedAt": "2026-12-04"
+  },
+  {
+   "id": "n-db9047e11f67",
+   "date": "2026-12-03",
+   "title": "Cabinet approves 51,144 social housing units in nine cities",
+   "summary": "The cabinet on 2 December approved 51,144 social housing units (about 90 sqm each) in nine cities, the first stage of phase eight of Housing for All Egyptians, awarded to registered contractors via NUCA and the Social Housing Fund. No cost was disclosed, but it implies continued public housing outlays and contractor demand; the minister puts the housing gap at 500–600k needed vs 200–250k built a year.",
+   "figure": "51,144 units",
+   "category": "construction",
+   "sectors": [
+    "housing",
+    "contractors"
+   ],
+   "source": "Ecofin Agency",
+   "url": "https://www.ecofinagency.com/news-services/0312-61466-egypt-approves-51-144-social-housing-units-across-nine-cities",
+   "addedAt": "2026-12-04"
+  },
+  {
+   "id": "n-b64178dee0ad",
+   "date": "2026-12-03",
+   "title": "State studies MOPCO takeover of Abu Qir Fertilizers, EGP 101bn assets",
+   "summary": "The Cabinet's State-Owned Companies Unit is studying a MOPCO acquisition of Abu Qir Fertilizers, creating a group with about EGP 101bn in assets and 3.8m tonnes a year of capacity; structure, valuation and timing are undecided. Both are major exporters with state stakes, so the deal bears on asset-sale proceeds and dividend flows, while MOPCO's $5.25/MMBtu gas price versus $8.50 for others is an implicit subsidy.",
+   "figure": "EGP 101bn assets; 3.8m t/yr",
+   "category": "investment",
+   "sectors": [
+    "fertilisers",
+    "chemicals"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/industry/2026/12/03/egypt-studies-mopco-abu-qir-acquisition-to-create-fertiliser-giant-with-egp101bn-in-assets%d9%8a/",
+   "addedAt": "2026-12-04"
+  },
   {
    "id": "n-9f89f9934639",
    "date": "2026-12-03",
@@ -16,6 +62,51 @@
    "source": "Enterprise",
    "url": "https://enterpriseam.com/egypt/2026/12/03/talaat-moustafa-to-build-three-hotels-on-ndps-old-tahrir-plot-samcrete-takes-25-year-usufruct-over-the-old-trade-ministry-hq-in-garden-city/",
    "addedAt": "2026-12-03"
+  },
+  {
+   "id": "n-467b1545dc6c",
+   "date": "2026-12-03",
+   "title": "Egypt PMI falls to 46.4 in November, input costs at 2018 high",
+   "summary": "S&P Global's Egypt PMI fell to 46.4 in November 2026 from 47.2, with output down at the fastest pace in five months and new orders at their second-sharpest drop in almost four years. Input-cost inflation hit its highest since July 2018 and selling-price inflation a six-month high, pointing to weaker activity-linked tax receipts and renewed price pressure.",
+   "figure": "PMI 46.4 (Oct 47.2)",
+   "category": "pmi",
+   "sectors": [
+    "manufacturing",
+    "non-oil private sector"
+   ],
+   "source": "Trading Economics",
+   "url": "https://tradingeconomics.com/egypt/manufacturing-pmi/news/606551",
+   "addedAt": "2026-12-04"
+  },
+  {
+   "id": "n-2796081328f0",
+   "date": "2026-12-03",
+   "title": "Talaat Moustafa Group plans 7,000-dunam economic city in Baghdad",
+   "summary": "Iraq's prime minister met TMG's CEO on a planned economic city of about 7,000 dunams (roughly 4,200 feddans) in Baghdad with residential, commercial and entertainment uses; no investment value was given. An Egyptian developer exporting construction services could bring FX earnings as the domestic property market slows.",
+   "figure": "~4,200 feddans",
+   "category": "construction",
+   "sectors": [
+    "real estate",
+    "contractors"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/03/talaat-moustafa-group-plans-7000-dunam-economic-city-in-baghdad/",
+   "addedAt": "2026-12-04"
+  },
+  {
+   "id": "n-664fb70193f5",
+   "date": "2026-12-02",
+   "title": "Gulf export certificates to be tested locally under Photon X–Meqyas deal",
+   "summary": "A three-year MoU between Egypt's Photon X and Saudi Meqyas, witnessed by Industry Minister Khaled Hashem, lets manufacturers obtain SASO, G-Mark and energy-efficiency certificates through accredited labs in Egypt instead of abroad. It cuts cost and time for appliance and electronics exporters to Gulf markets; no financial figures were given.",
+   "figure": "",
+   "category": "trade",
+   "sectors": [
+    "home appliances",
+    "electronics"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/02/egyptian-factories-to-obtain-gulf-export-certification-through-local-testing/",
+   "addedAt": "2026-12-04"
   },
   {
    "id": "n-07914d6c5f15",
@@ -179,6 +270,20 @@
    "source": "The Middle East Observer",
    "url": "https://meobserver.news/industry/2026/11/30/eu-delays-scrap-export-decision-as-egypt-seeks-to-protect-steel-industry-supplies/",
    "addedAt": "2026-12-01"
+  },
+  {
+   "id": "n-688a235d7703",
+   "date": "2026-11-30",
+   "title": "Beko targets 50% Egypt growth in 2027 after 75% in 2026",
+   "summary": "Beko says its Egypt business grew 75% in 2026 and targets 50% growth in 2027; locally made dishwashers are about half its Egyptian sales and the plant exports to 43 destinations. No investment or capacity figure was disclosed, but it adds to export-oriented appliance manufacturing.",
+   "figure": "+75% (2026); +50% target",
+   "category": "investment",
+   "sectors": [
+    "home appliances"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/11/30/beko-targets-50-growth-in-egypt-in-2027-after-75-expansion-in-2026/",
+   "addedAt": "2026-12-04"
   },
   {
    "id": "n-556a2676ce87",
