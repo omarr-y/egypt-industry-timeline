@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-04",
- "count": 362,
+ "updated": "2026-12-05",
+ "count": 368,
  "items": [
+  {
+   "id": "n-feabdd919b2d",
+   "date": "2026-12-04",
+   "title": "Egypt held 23% of intra-COMESA exports in 2025",
+   "summary": "At the 25th COMESA summit in Harare, Deputy Foreign Minister Mohamed Abu Bakr said Egypt accounted for 23% of total exports between COMESA members in 2025, the largest share, and backed the Tripartite FTA and AfCFTA. Regional market access matters for the push to grow non-oil manufactured exports to Africa; no absolute values were given.",
+   "figure": "23% share",
+   "category": "trade",
+   "sectors": [
+    "exports"
+   ],
+   "source": "Egyptian Gazette",
+   "url": "https://egyptian-gazette.com/egypt/egypt-urges-stronger-african-trade-at-comesa/",
+   "addedAt": "2026-12-05"
+  },
   {
    "id": "n-e2a69aeb3f4b",
    "date": "2026-12-03",
@@ -64,6 +78,21 @@
    "addedAt": "2026-12-03"
   },
   {
+   "id": "n-8894258ad8ff",
+   "date": "2026-12-03",
+   "title": "TMG targets tripling revenue by 2031, 40% in foreign currency",
+   "summary": "Talaat Moustafa Group's strategy update targets more than tripling 2026 revenue by 2031 with about 40% in foreign currency, doubling annual contracted sales from about EGP 340bn and delivering 175,000 units. The country's largest developer leaning on FX-earning hotels and exports signals where real-estate growth is expected to come from as the domestic market cools.",
+   "figure": "3x revenue; 40% FX",
+   "category": "construction",
+   "sectors": [
+    "real estate",
+    "hotels"
+   ],
+   "source": "Edge Consultancy",
+   "url": "https://edgeconsultancykw.com/talaat-moustafa-group-strategy-update-2031-ambitions/",
+   "addedAt": "2026-12-05"
+  },
+  {
    "id": "n-467b1545dc6c",
    "date": "2026-12-03",
    "title": "Egypt PMI falls to 46.4 in November, input costs at 2018 high",
@@ -92,6 +121,37 @@
    "source": "Daily News Egypt",
    "url": "https://dailynewsegypt.com/2026/12/03/talaat-moustafa-group-plans-7000-dunam-economic-city-in-baghdad/",
    "addedAt": "2026-12-04"
+  },
+  {
+   "id": "n-fe76f2dca3f3",
+   "date": "2026-12-02",
+   "title": "SCZone signs EGP 81m agri-chemicals and detergents plant in Sokhna",
+   "summary": "Prima Science for Industry signed an EGP 81m contract for a factory making agricultural pesticides, inorganic chemical compounds and detergents in the Sokhna Integrated Industrial Zone. Small in size, it adds to import-substituting chemicals capacity in the SCZone; no capacity or jobs figure was given.",
+   "figure": "EGP 81m",
+   "category": "investment",
+   "sectors": [
+    "chemicals",
+    "agrochemicals",
+    "detergents"
+   ],
+   "source": "Egyptian Gazette",
+   "url": "https://egyptian-gazette.com/evening-brief/sczone-signs-le81m-contract-for-agri-chemicals-factory-in-sokhna-2/",
+   "addedAt": "2026-12-05"
+  },
+  {
+   "id": "n-df9913250c42",
+   "date": "2026-12-02",
+   "title": "Electricity Law amendments raise fines for unlabelled appliances to EGP 1m",
+   "summary": "The House approved Electricity Law amendments letting EgyptERA license energy-efficiency firms and raising fines on appliance makers and importers that omit efficiency labels to EGP 200,000–1m (from EGP 100–1,000); large users above 500 kW face up to EGP 500,000. Tighter labelling enforcement raises compliance costs for appliance manufacturers but supports lower energy demand and subsidy costs.",
+   "figure": "EGP 200k–1m fines",
+   "category": "policy",
+   "sectors": [
+    "home appliances",
+    "energy"
+   ],
+   "source": "Enterprise",
+   "url": "https://enterpriseam.com/egypt/hardhats/the-house-approves-licensing-for-energy-efficiency-firms-and-fines-for-unlabeled-appliances-jump-to-as-much-as-egp-1-mn/",
+   "addedAt": "2026-12-05"
   },
   {
    "id": "n-664fb70193f5",
@@ -152,6 +212,21 @@
    "source": "GlobeNewswire",
    "url": "https://www.globenewswire.com/news-release/2026/12/01/3413152/0/en/ajman-bank-and-the-national-bank-of-egypt-sign-egp-15-5-billion-financing-agreement-with-horizon-egypt-for-sa-ada-new-cairo.html",
    "addedAt": "2026-12-02"
+  },
+  {
+   "id": "n-4b4c00a41dbe",
+   "date": "2026-12-01",
+   "title": "Transformation programme: manufacturing to drive 29% of this year's growth",
+   "summary": "The government targets 5.4% growth this fiscal year and 6.2–6.8% a year in 2027–2030, with manufacturing contributing 29% of projected growth and construction 7.2%; industry's GDP share is to rise from 15% to 20%, and one million housing units are planned over four years at about EGP 1trn. The housing figure frames a large public and private construction outlay over the next budget cycles.",
+   "figure": "Mfg 29% of growth; EGP 1trn housing",
+   "category": "policy",
+   "sectors": [
+    "manufacturing",
+    "housing"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/economy/2026/12/01/egypt-targets-up-to-6-8-growth-and-three-million-new-jobs-by-2030/",
+   "addedAt": "2026-12-05"
   },
   {
    "id": "n-24648e1d8d72",
@@ -402,6 +477,21 @@
    "source": "The Middle East Observer",
    "url": "https://meobserver.news/industry/2026/11/27/egypts-techno-group-targets-over-110mn-in-investment-in-2027/",
    "addedAt": "2026-11-28"
+  },
+  {
+   "id": "n-a436dc954614",
+   "date": "2026-11-27",
+   "title": "Fertiliser makers allowed to export 100% of output until year-end",
+   "summary": "In return for a 50% gas price rise (from $8.50 to $12.75/MMBtu), fertiliser producers may export up to 100% of output from 16 November to 31 December 2026, while the government approved 250,000 tonnes of fertiliser imports with the agriculture ministry covering the price gap. Higher gas revenue eases the energy bill, but the import subsidy adds a new fiscal cost.",
+   "figure": "Gas $12.75/MMBtu; 250k t imports",
+   "category": "policy",
+   "sectors": [
+    "fertilisers",
+    "energy"
+   ],
+   "source": "UkrAgroConsult",
+   "url": "https://ukragroconsult.com/en/news/egypt-temporarily-allows-unrestricted-fertilizer-exports-and-prepares-for-imports/",
+   "addedAt": "2026-12-05"
   },
   {
    "id": "n-49c75fd4cf2d",
