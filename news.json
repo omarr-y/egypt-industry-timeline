@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-05",
- "count": 368,
+ "updated": "2026-12-06",
+ "count": 372,
  "items": [
+  {
+   "id": "n-f5a6733e41a6",
+   "date": "2026-12-06",
+   "title": "Non-oil exports up only 4% in 9M 2026 as deficit widens 50%",
+   "summary": "Investment and Foreign Trade Ministry data (via Youm7) show non-oil exports at $38.48bn in January–September 2026 (+4%) against imports of $73.98bn (+22%), widening the non-oil trade deficit 50% to $35.5bn. Intermediate-goods exports rose 17.4% to $20.27bn and finished products 8.8% to $14.6bn, so manufactured exports are growing while gold drags the total.",
+   "figure": "$38.48bn (+4%); deficit $35.5bn",
+   "category": "trade",
+   "sectors": [
+    "manufacturing",
+    "exports"
+   ],
+   "source": "AFREEQUE (citing Youm7)",
+   "url": "https://afreeque.com/en/news/egypt-s-foreign-trade-reaches-112-46-billion",
+   "addedAt": "2026-12-06"
+  },
+  {
+   "id": "n-d429550ab4ac",
+   "date": "2026-12-05",
+   "title": "Shams Al-Sinaa launched: subsidised loans for 1,000 MW factory rooftop solar",
+   "summary": "The industry ministry, with Electricity, Finance and the CBE, launched a five-year programme financing 1,000 MW of rooftop solar at 7,000 factories via bank loans at 14%, with the Finance Ministry covering the interest-rate differential; it estimates about 270m cubic metres of gas saved a year. The interest subsidy is a new budget cost, offset partly by lower gas use and import needs.",
+   "figure": "1,000 MW; 14% loans",
+   "category": "policy",
+   "sectors": [
+    "energy",
+    "manufacturing"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/05/egypt-launches-1000-mw-solar-initiative-targeting-7000-factories/",
+   "addedAt": "2026-12-06"
+  },
   {
    "id": "n-feabdd919b2d",
    "date": "2026-12-04",
@@ -182,6 +212,21 @@
    "source": "The Middle East Observer",
    "url": "https://meobserver.news/industry/2026/12/02/prometeon-advances-550mn-alexandria-expansion-to-more-than-double-tyre-production/",
    "addedAt": "2026-12-03"
+  },
+  {
+   "id": "n-041e62c68458",
+   "date": "2026-12-02",
+   "title": "Jewellery and gemstone exports fall 42% to $3.9bn in ten months",
+   "summary": "The Building Materials and Metallurgical Industries Export Council says jewellery and precious-stone exports fell 42% y/y to about $3.9bn in January–October 2026, as shipments to the UAE dropped 58% to about $2.27bn while Switzerland rose 18% to about $1.6bn. Gold was a major driver of 2025 export growth, so its reversal drags on non-oil export totals.",
+   "figure": "$3.9bn (-42%)",
+   "category": "trade",
+   "sectors": [
+    "gold",
+    "jewellery"
+   ],
+   "source": "SEE News",
+   "url": "https://see.news/egypts-jewelry-and-gemstone-exports-fall-42-in-first-10-months-of-2026",
+   "addedAt": "2026-12-06"
   },
   {
    "id": "n-a4d697bb24c9",
@@ -550,6 +595,20 @@
    "source": "Enterprise",
    "url": "https://enterpriseam.com/egypt/2026/11/26/nassef-sawiris-gets-his-infrastructure-investment-giant-as-orascom-closes-oci-deal/",
    "addedAt": "2026-12-03"
+  },
+  {
+   "id": "n-861ab75a7ce8",
+   "date": "2026-11-26",
+   "title": "Palm Hills 9M profit falls 4.7% as gross margin narrows",
+   "summary": "Palm Hills' net profit fell 4.7% to EGP 3.374bn in 9M 2026 although revenue rose 24.4% to EGP 31.8bn; gross margin dropped to 35.1% from 40.8% and the backlog rose 22% to EGP 275bn. Rising construction costs are squeezing developer margins on homes sold earlier on long instalment plans.",
+   "figure": "EGP 3.37bn (-4.7%)",
+   "category": "construction",
+   "sectors": [
+    "real estate"
+   ],
+   "source": "The Rio Times",
+   "url": "https://www.riotimesonline.com/palm-hills-nine-month-profit-falls-egypt-2026/",
+   "addedAt": "2026-12-06"
   },
   {
    "id": "n-5f8049d3b382",
