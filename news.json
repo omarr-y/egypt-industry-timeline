@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06",
- "count": 372,
+ "updated": "2026-12-07",
+ "count": 377,
  "items": [
   {
    "id": "n-f5a6733e41a6",
@@ -16,6 +16,48 @@
    "source": "AFREEQUE (citing Youm7)",
    "url": "https://afreeque.com/en/news/egypt-s-foreign-trade-reaches-112-46-billion",
    "addedAt": "2026-12-06"
+  },
+  {
+   "id": "n-d8ef8cb78757",
+   "date": "2026-12-06",
+   "title": "IDA offers 1,153 industrial plots in 16th land round",
+   "summary": "The Industrial Development Authority's 16th round offers 1,153 serviced plots (about 5m sqm) in 36 zones across 23 governorates on 21-year lease-to-own or up to 50-year usufruct terms. Annual payments are 5% of the land price, rising 10% a year, and applications run 7–21 December. Leasing rather than selling spreads land revenue over time and lowers investors' upfront costs.",
+   "figure": "1,153 plots; ~5m sqm",
+   "category": "policy",
+   "sectors": [
+    "industrial land"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/06/egypt-offers-1153-industrial-land-plots-across-23-governorates-under-flexible-payment-systems/",
+   "addedAt": "2026-12-07"
+  },
+  {
+   "id": "n-2f52d480afae",
+   "date": "2026-12-06",
+   "title": "Naguib Sawiris warns 12–15-year payment plans put developers at risk",
+   "summary": "Naguib Sawiris warned that payment plans stretched to 12–15 years are risky when inflation, the exchange rate and construction costs are unpredictable, with financing costs that could reach 25%. He called for 20–25-year mortgages and faster permits (about six months now), and ruled out a bubble. The warning echoes margin pressure showing up in developer results.",
+   "figure": "12–15-year plans",
+   "category": "construction",
+   "sectors": [
+    "real estate"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/06/sawiris-warns-against-extended-payment-plans-calls-for-egypt-real-estate-market-reforms/",
+   "addedAt": "2026-12-07"
+  },
+  {
+   "id": "n-03e8899a8c15",
+   "date": "2026-12-06",
+   "title": "TLD delivers 650 units in 2026, targets EGP 30bn portfolio",
+   "summary": "The Land Developers delivered about 650 units in 2026 (550 at Armonia in the New Capital, 100 at il Bayou in Sahl Hasheesh) and aims to double its investment portfolio from about EGP 15bn to EGP 30bn by 2030. Steady deliveries are a check on whether off-plan sales turn into actual construction activity.",
+   "figure": "650 units; EGP 30bn target",
+   "category": "construction",
+   "sectors": [
+    "real estate"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/06/tld-delivers-650-units-in-2026-targets-egp-30bn-investment-portfolio-by-2030/",
+   "addedAt": "2026-12-07"
   },
   {
    "id": "n-d429550ab4ac",
@@ -451,6 +493,20 @@
    "addedAt": "2026-12-02"
   },
   {
+   "id": "n-f6c2b378fbc4",
+   "date": "2026-11-29",
+   "title": "Urbnlanes targets EGP 40bn sales in 2027, up from about EGP 10bn",
+   "summary": "Urbnlanes expects 2026 sales of EGP 9.5–10bn and targets EGP 40bn in 2027, with investment spending rising to EGP 10bn from EGP 4bn, self-financed. It has a land bank of about 600 feddans, including 430 at Ras El Hekma. A fourfold sales jump would rely heavily on the North Coast launch planned for next summer.",
+   "figure": "EGP 40bn 2027 target",
+   "category": "construction",
+   "sectors": [
+    "real estate"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/11/29/urbnlanes-targets-egp-40bn-in-real-estate-sales-in-2027/",
+   "addedAt": "2026-12-07"
+  },
+  {
    "id": "n-4e94c6d729fa",
    "date": "2026-11-29",
    "title": "Industrial production index rises 1.4% in September 2026",
@@ -537,6 +593,20 @@
    "source": "UkrAgroConsult",
    "url": "https://ukragroconsult.com/en/news/egypt-temporarily-allows-unrestricted-fertilizer-exports-and-prepares-for-imports/",
    "addedAt": "2026-12-05"
+  },
+  {
+   "id": "n-54c0b7beefad",
+   "date": "2026-11-27",
+   "title": "Tax experts propose property-tax relief to double real-estate exports",
+   "summary": "The Egyptian Association of Tax Experts proposed exempting or cutting annual property tax on homes that foreigners buy with money transferred from abroad, citing CBE data showing real-estate FDI rose about 47.5% to roughly $1.9bn in FY2024/25. Any exemption would trade property-tax revenue for FX inflows.",
+   "figure": "$1.9bn real-estate FDI",
+   "category": "construction",
+   "sectors": [
+    "real estate"
+   ],
+   "source": "Egyptian Gazette",
+   "url": "https://egyptian-gazette.com/egypt/tax-incentives-could-boost-egypts-real-estate-exports",
+   "addedAt": "2026-12-07"
   },
   {
    "id": "n-49c75fd4cf2d",
