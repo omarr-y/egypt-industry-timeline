@@ -1,7 +1,70 @@
 {
- "updated": "2026-12-07",
- "count": 377,
+ "updated": "2026-12-08",
+ "count": 382,
  "items": [
+  {
+   "id": "n-2f36bab96d65",
+   "date": "2026-12-07",
+   "title": "Egyptian Industrial Exports Company opens 20,000 sqm Nairobi export hub",
+   "summary": "The 'Bayt Masr' hub in Nairobi opens on 15 December with 25 Egyptian manufacturers, led by garments and textiles, offering warehousing, display, sales and payment collection; no investment value was disclosed. Kenya took $330.6mn of Egyptian exports in 2025, out of $7.6bn to AU countries, so the hub targets non-oil export growth beyond North Africa.",
+   "figure": "20,000 sqm; 25 firms",
+   "category": "trade",
+   "sectors": [
+    "textiles",
+    "garments",
+    "engineering",
+    "building materials"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/trade/2026/12/07/egypt-targets-africas-distribution-gap-with-nairobi-export-hub/",
+   "addedAt": "2026-12-08"
+  },
+  {
+   "id": "n-260750d651d2",
+   "date": "2026-12-07",
+   "title": "Egypt seeks EBRD and World Bank support to lift mining to 6% of GDP",
+   "summary": "Egypt is seeking EBRD and World Bank Group support for mineral processing centres under the National Mining Development Charter, targeting mining at about 6% of GDP by 2030; no investment amounts were disclosed. Moving from raw extraction to processing could add value-added exports and royalty and tax revenue.",
+   "figure": "6% of GDP by 2030",
+   "category": "policy",
+   "sectors": [
+    "mining",
+    "mineral processing"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/mining/2026/12/07/egypt-seeks-ebrd-and-world-bank-support-to-raise-minings-gdp-contribution-to-6-by-2030/",
+   "addedAt": "2026-12-08"
+  },
+  {
+   "id": "n-19f3bd8d897e",
+   "date": "2026-12-07",
+   "title": "Industry minister leads business delegation to Tokyo seeking Japanese investment",
+   "summary": "Khaled Hashem, leading an Egyptian business delegation in Tokyo, urged Japanese firms to invest in automotive, electrical equipment, electronics, pharmaceuticals and renewables, with JETRO cooperation. No investment figures were announced.",
+   "figure": "",
+   "category": "policy",
+   "sectors": [
+    "automotive",
+    "electronics",
+    "pharmaceuticals"
+   ],
+   "source": "Egyptian Gazette",
+   "url": "https://egyptian-gazette.com/egypt/industry-min-urges-japanese-firms-to-turn-strategic-ties-into-investments/",
+   "addedAt": "2026-12-08"
+  },
+  {
+   "id": "n-17fcc5c44d22",
+   "date": "2026-12-07",
+   "title": "Chemical and fertiliser exports top $11bn, $12bn targeted for 2026",
+   "summary": "The Chemical and Fertilisers Export Council chair says sector exports have passed $11bn so far in 2026, up 33%, and should exceed $12bn by year-end (9M was $9.54bn). The sector is a major FX earner, but its outlook depends on gas supply and the temporary higher gas price for fertiliser plants.",
+   "figure": ">$11bn (+33%)",
+   "category": "trade",
+   "sectors": [
+    "chemicals",
+    "fertilisers"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/07/egypts-chemical-fertiliser-exports-exceed-11bn-target-12bn-by-year-end/",
+   "addedAt": "2026-12-08"
+  },
   {
    "id": "n-f5a6733e41a6",
    "date": "2026-12-06",
@@ -387,6 +450,20 @@
    "source": "Daily News Egypt",
    "url": "https://dailynewsegypt.com/2026/11/30/mortgage-finance-up-40-7-this-year-as-fra-opens-first-sector-conference/",
    "addedAt": "2026-12-01"
+  },
+  {
+   "id": "n-ecabaaa90a77",
+   "date": "2026-11-30",
+   "title": "Schneider Electric's Egypt factory reaches 81% local content",
+   "summary": "Schneider Electric says its Egyptian factory has 81% local content and exports half its output to more than 35 countries, with about €320m invested in Egypt over four decades. A high-local-content exporter like this supports the electrical-equipment localisation push and FX earnings.",
+   "figure": "81% local content",
+   "category": "investment",
+   "sectors": [
+    "electrical equipment"
+   ],
+   "source": "Amwal Al Ghad",
+   "url": "https://en.amwalalghad.com/schneider-electric-says-egypt-factory-has-81-local-content/",
+   "addedAt": "2026-12-08"
   },
   {
    "id": "n-d89ecc9e3150",
