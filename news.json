@@ -1,7 +1,81 @@
 {
- "updated": "2026-12-08",
- "count": 382,
+ "updated": "2026-12-09",
+ "count": 388,
  "items": [
+  {
+   "id": "n-c2f5d2743510",
+   "date": "2026-12-08",
+   "title": "Qatar's Retaj in talks on EGP 6bn hotel in Historic Cairo",
+   "summary": "Retaj Hotels and Hospitality is negotiating with Egypt's Urban Development Fund on a four-star hotel on a 6,000 sqm site in Historic Cairo, with a targeted value of about EGP 6bn; no agreement, financing or timetable is final. It fits the state's monetisation of central-Cairo assets through Gulf partners, alongside the TMG Tahrir hotels deal.",
+   "figure": "~EGP 6bn",
+   "category": "construction",
+   "sectors": [
+    "hotels",
+    "real estate"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/tourism-egypt/2026/12/08/qatars-retaj-in-talks-for-egp6bn-hotel-development-in-historic-cairo",
+   "addedAt": "2026-12-09"
+  },
+  {
+   "id": "n-9bc39a52eb81",
+   "date": "2026-12-08",
+   "title": "Rebar averages about EGP 40,000/t; Ezz unchanged at EGP 40,850",
+   "summary": "Ex-factory steel averaged about EGP 40,000/t on 8 December (per Youm7), with Ezz lengths at EGP 40,850 and coils at EGP 38,000, El Marakby at EGP 39,800 and smaller mills at EGP 35,700–36,000. The average is down from about EGP 41,000 on 30 November, a slight easing in input costs for contractors and state projects.",
+   "figure": "~EGP 40,000/t",
+   "category": "construction",
+   "sectors": [
+    "steel",
+    "building materials"
+   ],
+   "source": "News Minimalist (citing Youm7)",
+   "url": "https://www.newsminimalist.com/articles/egyptian-steel-prices-hold-steady-at-40000-pounds-per-ton-on-december-8-0be4c0b3",
+   "addedAt": "2026-12-09"
+  },
+  {
+   "id": "n-56733971489e",
+   "date": "2026-12-08",
+   "title": "Parkside Developments launches EGP 2.8bn Canopy villa project in New Zayed",
+   "summary": "Parkside launched Canopy, more than 70 villas on 10 feddans in New Zayed worth EGP 2.8bn, plus about EGP 500m for a four-star hotel, with construction under way and full delivery targeted within three years. Another mid-sized West Cairo launch even as West Cairo sales fell sharply in 9M 2026.",
+   "figure": "EGP 2.8bn",
+   "category": "construction",
+   "sectors": [
+    "real estate"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/09/parkside-developments-launches-egp-2-8bn-canopy-project-in-new-zayed/",
+   "addedAt": "2026-12-09"
+  },
+  {
+   "id": "n-0779b2542954",
+   "date": "2026-12-08",
+   "title": "Misr Spinning and Weaving overhaul in Mahalla due Q1 2027",
+   "summary": "The state-owned Mahalla complex's modernisation (about EGP 24–27bn invested, financed partly by a €355m SERV-backed loan) is due for completion in Q1 2027, with eight upgraded factories to be listed on the EGX before mid-2027. It exports 60% of output and targets 80%; the listing would feed the state asset-sale programme.",
+   "figure": "EGP 24–27bn",
+   "category": "investment",
+   "sectors": [
+    "textiles",
+    "state-owned enterprises"
+   ],
+   "source": "AfricaNewsAnalysis (bird story agency)",
+   "url": "https://www.africanewsanalysis.com/egypts-textile-revival-could-bring-fabric-supplies-closer-to-garment-makers/08/11/17/19/12/2026/",
+   "addedAt": "2026-12-09"
+  },
+  {
+   "id": "n-bf1de9475194",
+   "date": "2026-12-07",
+   "title": "Machinery exporters host 35 buyers from 15 Arab and African markets",
+   "summary": "The Engineering Export Council's buyers' mission, alongside Interpack MEA (7–10 December), links 15 Egyptian machinery and equipment makers with 35 buyers from 15 Arab and African countries. Machinery exports grew from $57m in 2022 to $160m in 2025 and reached $103m in January–October 2026, a small but fast-growing export line.",
+   "figure": "$103m (10M 2026)",
+   "category": "trade",
+   "sectors": [
+    "machinery",
+    "engineering"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/07/egypt-targets-15-markets-through-machinery-equipment-buyers-mission/",
+   "addedAt": "2026-12-09"
+  },
   {
    "id": "n-2f36bab96d65",
    "date": "2026-12-07",
@@ -107,6 +181,23 @@
    "source": "Daily News Egypt",
    "url": "https://dailynewsegypt.com/2026/12/06/sawiris-warns-against-extended-payment-plans-calls-for-egypt-real-estate-market-reforms/",
    "addedAt": "2026-12-07"
+  },
+  {
+   "id": "n-1a9f9988a325",
+   "date": "2026-12-06",
+   "title": "Non-oil exports seen above $50bn in 2026 after $42.8bn in ten months",
+   "summary": "Youm7 figures (via AFREEQUE) put non-oil exports excluding oil and gold at $42.8bn in January–October 2026 versus $40.8bn a year earlier, with official forecasts of $50–51bn for the full year; Minister Farid puts growth at about 5%, or 12–14% adjusted for gold. Chemicals/fertilisers (over $10bn) and engineering ($5.5bn) account for over 36% of the total, so the year-end FX outlook rests heavily on gas-intensive sectors.",
+   "figure": "$42.8bn (10M); >$50bn 2026e",
+   "category": "trade",
+   "sectors": [
+    "manufacturing",
+    "chemicals",
+    "engineering",
+    "food processing"
+   ],
+   "source": "AFREEQUE (citing Youm7)",
+   "url": "https://afreeque.com/en/news/egyptian-non-oil-exports-could-top-50-billion",
+   "addedAt": "2026-12-09"
   },
   {
    "id": "n-03e8899a8c15",
