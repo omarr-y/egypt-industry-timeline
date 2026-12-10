@@ -1,7 +1,54 @@
 {
- "updated": "2026-12-09",
- "count": 388,
+ "updated": "2026-12-10",
+ "count": 393,
  "items": [
+  {
+   "id": "n-b14d031a9f6a",
+   "date": "2026-12-10",
+   "title": "Sokhna signs $1.4bn factory contracts led by Sailun's second tyre plant",
+   "summary": "Contracts signed in Sokhna on 9 December total about $1.4bn: Sailun's Senro Tyre $1bn second plant (24m tyres a year on 850,000 sqm), Nantong Taihe's $274m caustic soda and herbicide complex, and Ecobat's $120m prefabricated wall-panel plant. Together they equal nearly a fifth of SCZone's $7.26bn FY2025/26 contracts. The tyre output is largely for export, which supports future FX earnings.",
+   "figure": "$1.4bn",
+   "category": "investment",
+   "sectors": [
+    "tyres",
+    "chemicals",
+    "building materials"
+   ],
+   "source": "Enterprise",
+   "url": "https://enterpriseam.com/egypt/2026/12/10/sokhna-lands-usd-1-4-bn-in-industrial-investments-led-by-sailuns-second-tire-complex/",
+   "addedAt": "2026-12-10"
+  },
+  {
+   "id": "n-ec076afd6c58",
+   "date": "2026-12-09",
+   "title": "Bus sales up 78%, trucks up 26% in nine months",
+   "summary": "AMIC data show 13,900 buses (+78%) and 25,300 trucks (+26%) sold in January–September 2026, but imports grew faster than local assembly: imported trucks rose 83.2% versus 19.7% for locally assembled ones. GB Bus is adding about $12m of capacity. Rising import shares in commercial vehicles add to the import bill and cut against the automotive localisation goals.",
+   "figure": "Buses +78%; trucks +26%",
+   "category": "investment",
+   "sectors": [
+    "automotive",
+    "commercial vehicles"
+   ],
+   "source": "Enterprise",
+   "url": "https://enterpriseam.com/egypt/2026/12/09/egypts-bus-and-truck-growth-comes-from-the-bottom-of-the-range-while-investment-goes-to-the-top/",
+   "addedAt": "2026-12-10"
+  },
+  {
+   "id": "n-b10f121c5c84",
+   "date": "2026-12-09",
+   "title": "Wadico rock supply deal for $500m Ain Sokhna phosphate fertiliser plant",
+   "summary": "MRMIA, Wadico and El Sewedy Capital, with the IFC as financing partner, signed phosphate rock supply for a $500m plant making about 500,000 tonnes of phosphate fertiliser a year, with production due in 2030. Stakes and the IFC contribution are undisclosed. The plant processes domestic rock instead of exporting it raw, in line with the push for higher value-added exports.",
+   "figure": "$500m; 500k t/yr",
+   "category": "investment",
+   "sectors": [
+    "fertilisers",
+    "mining",
+    "chemicals"
+   ],
+   "source": "Enterprise",
+   "url": "https://enterpriseam.com/egypt/2026/12/09/mining-authority-and-wadico-sign-rock-supply-deal-for-usd-500-mn-ain-sokhna-fertilizer-plant/",
+   "addedAt": "2026-12-10"
+  },
   {
    "id": "n-c2f5d2743510",
    "date": "2026-12-08",
@@ -440,6 +487,23 @@
    "addedAt": "2026-12-02"
   },
   {
+   "id": "n-9f4c78d99c03",
+   "date": "2026-12-01",
+   "title": "Building materials and metallurgy exports fall 22% to $10.05bn",
+   "summary": "Export council data show building materials, refractories and metallurgy exports at $10.05bn in January–October 2026 versus $12.83bn, driven by jewellery (-42%) and iron and steel (-9% to $1.43bn), while cement rose 11% to $826m and copper and aluminium grew 14–17%. Exports to the UAE fell 57% to $2.32bn. The sector was about 30% of 2025 non-oil exports, so its fall weighs heavily on the export total.",
+   "figure": "$10.05bn (-22%)",
+   "category": "trade",
+   "sectors": [
+    "building materials",
+    "cement",
+    "steel",
+    "metals"
+   ],
+   "source": "Amwal Al Ghad",
+   "url": "https://amwalalghad.com/zz84",
+   "addedAt": "2026-12-10"
+  },
+  {
    "id": "n-83e86ca909b7",
    "date": "2026-12-01",
    "title": "NBE and Ajman Bank lend EGP 15.5bn for Horizon's SA'ADA New Cairo",
@@ -511,6 +575,20 @@
    "source": "Daily News Egypt",
    "url": "https://dailynewsegypt.com/2026/12/01/everest-properties-plans-egp-10bn-investment-in-two-new-cairo-office-developments/",
    "addedAt": "2026-12-02"
+  },
+  {
+   "id": "n-0c5c96288d3e",
+   "date": "2026-12-01",
+   "title": "Madinet Masr signs 104-feddan Ras El Hekma co-development targeting EGP 46bn",
+   "summary": "Madinet Masr (68%) and Al Tasamoh (32%) will co-develop a 104-feddan plot at KM 188 in Ras El Hekma, targeting EGP 46bn in sales, with no investment figure or construction timeline disclosed. It is the developer's second North Coast co-development since September. The North Coast remains the main source of developer sales growth while West Cairo slows.",
+   "figure": "EGP 46bn target sales",
+   "category": "construction",
+   "sectors": [
+    "real estate"
+   ],
+   "source": "Enterprise",
+   "url": "https://enterpriseam.com/egypt/2026/12/01/madinet-masr-signs-a-second-north-coast-co-development-a-104-feddan-ras-el-hekma-plot/",
+   "addedAt": "2026-12-10"
   },
   {
    "id": "n-0b72c360b652",
