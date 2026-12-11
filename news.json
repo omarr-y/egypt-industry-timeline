@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10",
- "count": 393,
+ "updated": "2026-12-11",
+ "count": 394,
  "items": [
   {
    "id": "n-b14d031a9f6a",
@@ -17,6 +17,22 @@
    "source": "Enterprise",
    "url": "https://enterpriseam.com/egypt/2026/12/10/sokhna-lands-usd-1-4-bn-in-industrial-investments-led-by-sailuns-second-tire-complex/",
    "addedAt": "2026-12-10"
+  },
+  {
+   "id": "n-a55019576ff4",
+   "date": "2026-12-10",
+   "title": "Fuel prices raised about 10%; diesel up to EGP 22.50/litre",
+   "summary": "The Automatic Fuel Pricing Committee raised prices from 10 December, its second increase of 2026: diesel rose 9.8% to EGP 22.50 a litre, 92-octane petrol 10.1% to EGP 24.50 and automotive natural gas 19.2% to EGP 15.50 per cubic metre. The committee expects the EGP 115bn petroleum subsidy allocation to be exceeded, with MEO estimating the local-currency Brent cost at 61% above the budget assumption. Higher diesel costs push up transport and production costs for manufacturers.",
+   "figure": "Diesel EGP 22.50 (+9.8%)",
+   "category": "policy",
+   "sectors": [
+    "energy",
+    "transport",
+    "all manufacturing"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/economy/2026/12/10/egypt-raises-fuel-prices-as-energy-costs-threaten-egp-115bn-subsidy-budget/",
+   "addedAt": "2026-12-11"
   },
   {
    "id": "n-ec076afd6c58",
