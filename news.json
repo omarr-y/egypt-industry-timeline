@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-11",
- "count": 394,
+ "updated": "2026-12-12",
+ "count": 400,
  "items": [
+  {
+   "id": "n-cbb85794bfd8",
+   "date": "2026-12-11",
+   "title": "Italy's IREM gets 200,000 sqm industrial complex at Gargoub port",
+   "summary": "IREM Egypt Construction signed a 15-year usufruct on about 200,000 sqm at Gargoub Seaport to make oil and gas pipeline systems, heavy steel structures and ship components, combined with re-exports; no investment value, jobs or timeline was disclosed. Port land leased on usufruct brings in state revenue without an outright land sale.",
+   "figure": "200,000 sqm; 15 years",
+   "category": "investment",
+   "sectors": [
+    "engineering",
+    "steel structures",
+    "shipbuilding"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/industry/2026/12/11/italys-irem-secures-15-year-deal-for-200000m%C2%B2-industrial-complex-at-egypts-gargoub-port/",
+   "addedAt": "2026-12-12"
+  },
   {
    "id": "n-b14d031a9f6a",
    "date": "2026-12-10",
@@ -35,6 +51,21 @@
    "addedAt": "2026-12-11"
   },
   {
+   "id": "n-5dfd0e7cab35",
+   "date": "2026-12-10",
+   "title": "Confectioner Corona to invest €14m in two new lines in 2027",
+   "summary": "Corona will spend €14m of its own funds on two German-technology lines (about €7m each) for chocolate, biscuits and wafers, raising its line count from six to eight, with the first due in H1 2027 and the second in H2 2027. Self-financed food-industry capex adds capacity without drawing on subsidised credit schemes.",
+   "figure": "€14m",
+   "category": "investment",
+   "sectors": [
+    "food processing",
+    "confectionery"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/industry/2026/12/10/egypts-corona-targets-e14mn-manufacturing-expansion-in-2027/",
+   "addedAt": "2026-12-12"
+  },
+  {
    "id": "n-ec076afd6c58",
    "date": "2026-12-09",
    "title": "Bus sales up 78%, trucks up 26% in nine months",
@@ -64,6 +95,35 @@
    "source": "Enterprise",
    "url": "https://enterpriseam.com/egypt/2026/12/09/mining-authority-and-wadico-sign-rock-supply-deal-for-usd-500-mn-ain-sokhna-fertilizer-plant/",
    "addedAt": "2026-12-10"
+  },
+  {
+   "id": "n-26fcbaa4f400",
+   "date": "2026-12-09",
+   "title": "Housing ministry to offer 200,000 units from early 2027",
+   "summary": "Housing Minister Randa El-Menshawy agreed to start offering about 200,000 housing units from the beginning of 2027 as the first phase of the national programme for one million units by 2030, with social, rental and rent-to-own units about 65% of the target and a bigger role for private developers. The first phase sets the pace of public housing outlays and contractor demand in FY2026/27–2027/28.",
+   "figure": "200,000 units",
+   "category": "construction",
+   "sectors": [
+    "housing"
+   ],
+   "source": "Amwal Al Ghad (Arabic)",
+   "url": "https://amwalalghad.com/jcqz",
+   "addedAt": "2026-12-12"
+  },
+  {
+   "id": "n-20f73b7a997c",
+   "date": "2026-12-09",
+   "title": "27 gold and phosphate exploration blocks awarded to 11 companies",
+   "summary": "The first Open Blocks round awarded 27 blocks (12 gold, 15 phosphate), with AngloGold Ashanti taking seven gold blocks and Misr Phosphate, WADICO and Indorama among phosphate winners; three Ain Sokhna fertiliser projects worth over $2.5bn (about 2.4m t/yr) are in the pipeline. More local phosphate supply underpins value-added fertiliser exports, though fiscal terms were not disclosed.",
+   "figure": "27 blocks; >$2.5bn fertiliser pipeline",
+   "category": "policy",
+   "sectors": [
+    "mining",
+    "fertilisers"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/mining/2026/12/09/egypt-awards-27-gold-and-phosphate-blocks-as-mining-reforms-draw-investors/",
+   "addedAt": "2026-12-12"
   },
   {
    "id": "n-c2f5d2743510",
@@ -108,6 +168,35 @@
    "source": "Daily News Egypt",
    "url": "https://dailynewsegypt.com/2026/12/09/parkside-developments-launches-egp-2-8bn-canopy-project-in-new-zayed/",
    "addedAt": "2026-12-09"
+  },
+  {
+   "id": "n-49940b5bc57e",
+   "date": "2026-12-08",
+   "title": "EIPICO selected as pharmaceutical supplier to Namibia",
+   "summary": "EIPICO is the only Egyptian maker among 34 international suppliers selected by Namibia; it exports to 67 countries and its 2025 pharmaceutical exports were EGP 2.97bn (+18.7%). Namibia imported $183.6m of medicines in 2025 but only about $27,500 from Egypt, so the opening is small but adds to the push into African markets.",
+   "figure": "EGP 2.97bn exports (2025)",
+   "category": "trade",
+   "sectors": [
+    "pharmaceuticals"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/pharmaceuticals/2026/12/08/eipico-opens-new-export-front-in-namibia-as-egypt-targets-africas-pharmaceutical-market/",
+   "addedAt": "2026-12-12"
+  },
+  {
+   "id": "n-3afb8d9aa0c3",
+   "date": "2026-12-08",
+   "title": "Sisi inaugurates expanded Ain Sokhna port, 11m TEU design capacity",
+   "summary": "The upgraded Ain Sokhna port now has 23 km of quays (from 3 km in 2014) and an 11m TEU design capacity, against 1.11m TEU handled in 2025; Sisi said over EGP 2trn has gone into transport and logistics infrastructure. The gap between capacity and current throughput shows how much of this public capex still has to earn a return.",
+   "figure": "11m TEU capacity; EGP 2trn",
+   "category": "construction",
+   "sectors": [
+    "infrastructure",
+    "ports"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/economy/2026/12/08/sisi-opens-expanded-sokhna-port-as-egypt-bets-on-trade-and-logistics-growth/",
+   "addedAt": "2026-12-12"
   },
   {
    "id": "n-0779b2542954",
