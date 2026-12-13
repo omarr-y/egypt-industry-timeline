@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-12",
- "count": 400,
+ "updated": "2026-12-13",
+ "count": 404,
  "items": [
+  {
+   "id": "n-2f1bf37641c9",
+   "date": "2026-12-12",
+   "title": "Contractor shortage and late payments threaten real estate project delivery",
+   "summary": "Shorouk reports annual construction output of EGP 300–400bn against developer sales of over EGP 5trn in four years, with only about 10% of contractors financially strong; developers pay contractors late, banks have tightened lending and price-escalation compensation is called insufficient. The gap between sales and building capacity points to delivery delays and a risk of stalled projects that may end up with state vehicles.",
+   "figure": "EGP 300–400bn/yr output",
+   "category": "construction",
+   "sectors": [
+    "contractors",
+    "real estate"
+   ],
+   "source": "News Minimalist (citing Shorouk News)",
+   "url": "https://www.newsminimalist.com/articles/egypts-contractor-crisis-threatens-real-estate-project-completion-f79ed99e",
+   "addedAt": "2026-12-13"
+  },
   {
    "id": "n-cbb85794bfd8",
    "date": "2026-12-11",
@@ -64,6 +79,39 @@
    "source": "The Middle East Observer",
    "url": "https://meobserver.news/industry/2026/12/10/egypts-corona-targets-e14mn-manufacturing-expansion-in-2027/",
    "addedAt": "2026-12-12"
+  },
+  {
+   "id": "n-1fcbb942ef74",
+   "date": "2026-12-10",
+   "title": "Oil minister: higher prices added $10bn to 2026 energy import bill",
+   "summary": "The petroleum minister said Egypt spent about $28bn on petroleum products and gas from January to December, against about $18bn at January prices, and that gas supplies to fertiliser and steel plants have been cut by 30%. The extra $10bn explains the fuel and industrial gas price rises and the pressure on the energy subsidy line, while the gas cuts weigh on output and exports in two large industrial sectors.",
+   "figure": "$28bn (+$10bn)",
+   "category": "policy",
+   "sectors": [
+    "energy",
+    "fertilisers",
+    "steel"
+   ],
+   "source": "Ahram Online",
+   "url": "https://english.ahram.org.eg/News/585595.aspx",
+   "addedAt": "2026-12-13"
+  },
+  {
+   "id": "n-057b571a15d2",
+   "date": "2026-12-10",
+   "title": "Industrial gas prices raised $1/MMBtu by Decree 3946 from 16 December",
+   "summary": "PM Decree 3946 of 2026 raises gas for steel, non-nitrogen fertilisers and petrochemicals to $8.75/MMBtu from $7.75 and for other industry to $7.75 from $6.75, lifts the ethane-propane floor to $7.75 from $6.5 and leaves cement at $14, effective 16 December. Higher base prices narrow the gap with LNG import costs and so ease the energy subsidy bill, but they add to factory costs; SteelOrbis says DRI-based steel mills are the most exposed.",
+   "figure": "+$1 to $8.75/MMBtu",
+   "category": "policy",
+   "sectors": [
+    "steel",
+    "fertilisers",
+    "petrochemicals",
+    "energy"
+   ],
+   "source": "Bloom Gate",
+   "url": "https://bloom-gate.com/%D8%A3%D8%B3%D9%88%D8%A7%D9%82/%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%AA%D8%B1%D9%81%D8%B9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%BA%D8%A7%D8%B2-%D9%84%D9%85%D8%B5%D8%A7%D9%86%D8%B9-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A/",
+   "addedAt": "2026-12-13"
   },
   {
    "id": "n-ec076afd6c58",
@@ -499,6 +547,22 @@
    "source": "Daily News Egypt",
    "url": "https://dailynewsegypt.com/2026/12/03/talaat-moustafa-group-plans-7000-dunam-economic-city-in-baghdad/",
    "addedAt": "2026-12-04"
+  },
+  {
+   "id": "n-26643d1a1e9c",
+   "date": "2026-12-03",
+   "title": "EU extends CBAM to 417 steel- and aluminium-heavy products from 2028",
+   "summary": "EU Parliament and Council agreed to add 417 downstream products to the carbon border levy from 1 January 2028, raising covered imports to about EUR 265bn from EUR 111bn; formal adoption is still needed. Earlier government estimates put Egypt's potential annual CBAM losses at $317mn, 74% from iron and steel, so the wider scope adds risk for engineering and metal-product exports to Egypt's largest market.",
+   "figure": "417 products; EUR 265bn",
+   "category": "trade",
+   "sectors": [
+    "steel",
+    "aluminium",
+    "engineering"
+   ],
+   "source": "Enterprise",
+   "url": "https://enterpriseam.com/egypt/2026/12/03/eu-lawmakers-agree-to-extend-carbon-border-levy-to-417-steel-and-aluminum-heavy-product-categories-from-2028/",
+   "addedAt": "2026-12-13"
   },
   {
    "id": "n-fe76f2dca3f3",
