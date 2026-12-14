@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13",
- "count": 404,
+ "updated": "2026-12-14",
+ "count": 406,
  "items": [
   {
    "id": "n-2f1bf37641c9",
@@ -114,6 +114,21 @@
    "addedAt": "2026-12-13"
   },
   {
+   "id": "n-02b979b3df43",
+   "date": "2026-12-10",
+   "title": "Qatari Diar's $29.7bn Alam El Roum city gets golden licence",
+   "summary": "Alam El Roum, Qatari Diar's $29.7bn, 20.6m sqm North Coast city in Matrouh, received a golden licence under the domestic investment regime. Its investment-zone status gives a flat 2% customs duty on imported machinery and lets up to 50% of investment costs be deducted from taxable income for up to seven years. The EGP 220bn first phase began in August, with first deliveries due in 2030. The tax deduction is revenue forgone, set against the FX inflow from the land deal.",
+   "figure": "$29.7bn; EGP 220bn phase 1",
+   "category": "construction",
+   "sectors": [
+    "real estate",
+    "tourism"
+   ],
+   "source": "Enterprise",
+   "url": "https://enterpriseam.com/egypt/2026/12/10/734307/",
+   "addedAt": "2026-12-14"
+  },
+  {
    "id": "n-ec076afd6c58",
    "date": "2026-12-09",
    "title": "Bus sales up 78%, trucks up 26% in nine months",
@@ -172,6 +187,21 @@
    "source": "The Middle East Observer",
    "url": "https://meobserver.news/mining/2026/12/09/egypt-awards-27-gold-and-phosphate-blocks-as-mining-reforms-draw-investors/",
    "addedAt": "2026-12-12"
+  },
+  {
+   "id": "n-e7bf41fa785b",
+   "date": "2026-12-08",
+   "title": "CIB-led banks lend EGP 10bn for East Alexandria shore protection",
+   "summary": "A CIB-led group of seven banks (including NBE with EGP 2bn and HDB with EGP 1.25bn) signed a four-year EGP 10.02bn loan to contractor Kased Khair for marine works on phase one of the East Alexandria shore protection project. The project is tied to relocating 50,000 housing units. Bank credit is funding a large state-linked infrastructure job, which matters for contractor liquidity and public investment arrears.",
+   "figure": "EGP 10.02bn",
+   "category": "construction",
+   "sectors": [
+    "contractors",
+    "infrastructure"
+   ],
+   "source": "Enterprise",
+   "url": "https://enterpriseam.com/egypt/2026/12/08/734020/",
+   "addedAt": "2026-12-14"
   },
   {
    "id": "n-c2f5d2743510",
