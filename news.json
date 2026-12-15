@@ -1,7 +1,80 @@
 {
- "updated": "2026-12-14",
- "count": 406,
+ "updated": "2026-12-15",
+ "count": 411,
  "items": [
+  {
+   "id": "n-7dd76950fa7b",
+   "date": "2026-12-14",
+   "title": "India's CLN Energy signs $50m lithium-ion battery plant in Sokhna",
+   "summary": "CLN Energy Solutions signed with SCZone developer MDC for a $50m plant making 1 GWh of lithium-ion storage systems a year in ready-built units, with about 100 jobs and production due in January 2027. It adds to the battery-storage manufacturing cluster forming in the SCZone, which could reduce imports of storage equipment for renewables projects.",
+   "figure": "$50m; 1 GWh/yr",
+   "category": "investment",
+   "sectors": [
+    "batteries",
+    "renewable energy equipment"
+   ],
+   "source": "The Rio Times (citing Al-Mal, Youm7)",
+   "url": "https://www.riotimesonline.com/egypt-sokhna-battery-factory-50-million/",
+   "addedAt": "2026-12-15"
+  },
+  {
+   "id": "n-c93af898c160",
+   "date": "2026-12-13",
+   "title": "Industry minister sets five target industrial groups for domestic manufacturing",
+   "summary": "Khaled Hashem grouped the industrial strategy's targets into five groups: industries integrated into global supply chains, strategic industries, complementary and supporting industries, enabling industries, and circular-economy and recycling industries. No numeric targets or budget figures were given, so the fiscal cost of incentives tied to these groups is still unknown.",
+   "figure": "",
+   "category": "policy",
+   "sectors": [
+    "manufacturing"
+   ],
+   "source": "Ahram Online",
+   "url": "https://english.ahram.org.eg/News/585822.aspx",
+   "addedAt": "2026-12-15"
+  },
+  {
+   "id": "n-5ed000a843de",
+   "date": "2026-12-13",
+   "title": "Contractors' federation says diesel hike adds pressure, urges arrears payment",
+   "summary": "Federation head Mohamed Sami Saad said the 9.8% diesel rise to EGP 22.50/litre raises equipment, generator and materials-transport costs on contracts priced earlier, and asked the Cabinet and Housing Ministry to speed up overdue payments and add cost-adjustment mechanisms. This points to pressure for price-escalation compensation and faster settlement of state arrears to contractors.",
+   "figure": "Diesel +9.8% to EGP 22.50/l",
+   "category": "construction",
+   "sectors": [
+    "contractors"
+   ],
+   "source": "Amwal Al Ghad (Arabic)",
+   "url": "https://amwalalghad.com/oshz",
+   "addedAt": "2026-12-15"
+  },
+  {
+   "id": "n-50bfe538cbcf",
+   "date": "2026-12-13",
+   "title": "Rocal to invest $45m, including $34m insulation plant in 10th of Ramadan",
+   "summary": "Insulation maker Rocal plans $45m of investment, including a $34m, 70,000 sqm factory in 10th of Ramadan City due to start in January 2027, with over 70% of output for export; it targets $30m overseas sales within two years from $15m in 2025. Egypt's insulation exports rose about 22% to $70m in 9M 2026, a small but growing building-materials export line.",
+   "figure": "$34m Egypt plant; $45m total",
+   "category": "investment",
+   "sectors": [
+    "building materials",
+    "insulation"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/industry/2026/12/13/egypts-rocal-targets-45mn-north-african-expansion-as-it-seeks-to-double-exports/",
+   "addedAt": "2026-12-15"
+  },
+  {
+   "id": "n-14658b0ca14f",
+   "date": "2026-12-13",
+   "title": "Mogamma El Tahrir hotel developer arranging $116m bank loan",
+   "summary": "Cairo House Egypt is arranging a $116m loan (EFG Hermes as arranger) to cover almost 60% of the $200m conversion of the Mogamma El Tahrir into a 500-room Marriott Autograph Collection hotel, with work due to start within weeks and take 18–20 months. The project already missed an end-2024 deadline; it is part of the monetisation of state-owned downtown buildings alongside the TMG Tahrir hotels.",
+   "figure": "$116m loan; $200m project",
+   "category": "construction",
+   "sectors": [
+    "hotels",
+    "real estate"
+   ],
+   "source": "Enterprise (citing CNN Business Arabic)",
+   "url": "https://enterpriseam.com/egypt/2026/12/13/734518/",
+   "addedAt": "2026-12-15"
+  },
   {
    "id": "n-2f1bf37641c9",
    "date": "2026-12-12",
