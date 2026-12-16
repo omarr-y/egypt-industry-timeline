@@ -1,7 +1,67 @@
 {
- "updated": "2026-12-15",
- "count": 411,
+ "updated": "2026-12-16",
+ "count": 420,
  "items": [
+  {
+   "id": "n-fbe0858f518b",
+   "date": "2026-12-15",
+   "title": "TMG signs $28m contract for 160 villas in Oman",
+   "summary": "Talaat Moustafa Group awarded a $28m, 24-month contract to a unit of Saudi Al Kathiri Holding to build 160 villas at its Jood project in Oman. TMG plans over $5bn of investment across two Omani developments totalling about 15,000 units.",
+   "figure": "$28m",
+   "category": "construction",
+   "sectors": [
+    "real estate",
+    "contractors"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/real-estate/2026/12/15/tmg-advances-5bn-plus-oman-expansion-with-28mn-saudi-construction-deal/",
+   "addedAt": "2026-12-16"
+  },
+  {
+   "id": "n-d90f7c8181c0",
+   "date": "2026-12-15",
+   "title": "Shams El-Senaa rooftop solar scheme receives 43 factory applications",
+   "summary": "The Industry Ministry has received 43 factory applications under the 1,000 MW rooftop solar initiative, with concessional bank loans at 14% for up to five years capped at EGP 100m per client (EGP 200m with related parties). The Finance Ministry covers the interest gap, so take-up drives the subsidy cost.",
+   "figure": "43 applications",
+   "category": "policy",
+   "sectors": [
+    "energy",
+    "solar"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/15/industry-ministry-receives-43-applications-for-rooftop-solar-installations-under-shams-el-senaa-initiative/",
+   "addedAt": "2026-12-16"
+  },
+  {
+   "id": "n-baa8416590d4",
+   "date": "2026-12-15",
+   "title": "QIZ exports up 7.5% to $1.05bn as India–US pact looms",
+   "summary": "Exports under the QIZ programme rose 7.5% to $1.05bn in the first eight months of 2026, 46% of Egypt's exports to the US (AmCham Egypt). An interim India–US trade deal cutting India's extra tariff to 17% could erode Egypt's relative advantage for textile exporters.",
+   "figure": "$1.05bn",
+   "category": "trade",
+   "sectors": [
+    "textiles",
+    "garments"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/trade/2026/12/15/india-and-us-advance-trade-pact-targeting-500bn-by-2030/",
+   "addedAt": "2026-12-16"
+  },
+  {
+   "id": "n-7c59f68d423c",
+   "date": "2026-12-15",
+   "title": "Al Mousa Cables to start Egypt cable plant in 2027",
+   "summary": "Al Mousa Cables completed phase one of its 10th of Ramadan cable factory at a cost of over $50m and will start commercial production in 2027, exporting mainly to Saudi Arabia and the UAE. Its Egypt sales are seen rising from about EGP 700m this year to over EGP 900m in 2027.",
+   "figure": ">$50m",
+   "category": "investment",
+   "sectors": [
+    "cables",
+    "electrical equipment"
+   ],
+   "source": "EnterpriseAM",
+   "url": "https://enterpriseam.com/egypt/2026/12/15/dc-congo-eyes-our-contractors-to-turn-its-350-km-river-route-into-a-trade-artery-to-the-atlantic/",
+   "addedAt": "2026-12-16"
+  },
   {
    "id": "n-7dd76950fa7b",
    "date": "2026-12-14",
@@ -16,6 +76,50 @@
    "source": "The Rio Times (citing Al-Mal, Youm7)",
    "url": "https://www.riotimesonline.com/egypt-sokhna-battery-factory-50-million/",
    "addedAt": "2026-12-15"
+  },
+  {
+   "id": "n-6138793f197d",
+   "date": "2026-12-14",
+   "title": "TMG's EGP 1.4tn The Spine licensed as investment zone",
+   "summary": "A decree licenses TMG subsidiary Orion Urban Development to build The Spine, a 506-feddan mixed-use investment zone inside Madinaty with EGP 1.4tn in planned investment, to be completed within 12 years. It joins Ras El Hekma and Alam El Roum among megaprojects run under investment-zone licences.",
+   "figure": "EGP 1.4tn",
+   "category": "construction",
+   "sectors": [
+    "real estate"
+   ],
+   "source": "EnterpriseAM",
+   "url": "https://enterpriseam.com/egypt/2026/12/14/tmgs-egp-1-4-tn-the-spine-is-now-an-officially-licensed-investment-zone/",
+   "addedAt": "2026-12-16"
+  },
+  {
+   "id": "n-46f56779760c",
+   "date": "2026-12-14",
+   "title": "Exports to G20 up 17.7% to $20.6bn in ten months",
+   "summary": "CAPMAS data show exports to G20 economies rose 17.7% to $20.6bn in January–October 2026, led by garments ($2.4bn), fruit and vegetables, fertilisers and plastics. Imports from the G20 grew faster, up 26.1% to $78.3bn, widening the bilateral gap to about $57.7bn.",
+   "figure": "$20.6bn",
+   "category": "trade",
+   "sectors": [
+    "garments",
+    "fertilisers",
+    "plastics"
+   ],
+   "source": "The Rio Times",
+   "url": "https://riotimesonline.com/egypt-exports-to-g20-rise-17-7-percent-january-october-2026",
+   "addedAt": "2026-12-16"
+  },
+  {
+   "id": "n-456e99ccf549",
+   "date": "2026-12-14",
+   "title": "OECD: Egypt had largest greenfield FDI pledge gain outside OECD",
+   "summary": "The OECD's first Global Investment Outlook, using fDi Markets data, finds Egypt's average annual greenfield pledges rose by about $26bn between 2016–19 and 2021–25, more than India or Brazil. The gain is concentrated in renewables rather than manufacturing, and pledges are announcements, not realised inflows.",
+   "figure": "+$26bn/yr",
+   "category": "investment",
+   "sectors": [
+    "renewables"
+   ],
+   "source": "EnterpriseAM",
+   "url": "https://enterpriseam.com/egypt/2026/12/14/foreign-investors-pledged-more-new-money-in-egypt-than-anywhere-else-outside-oecd-mostly-for-renewables/",
+   "addedAt": "2026-12-16"
   },
   {
    "id": "n-c93af898c160",
@@ -76,6 +180,20 @@
    "addedAt": "2026-12-15"
   },
   {
+   "id": "n-837cd85a822d",
+   "date": "2026-12-12",
+   "title": "Cement holds near EGP 4,000/t despite fuel price hike",
+   "summary": "Grey cement stayed around EGP 4,000 per tonne on 12 December, with consumers paying about EGP 4,200 and ex-factory prices averaging EGP 3,820. Prices have not yet reflected the fuel increase, and the market awaits the effect of the higher industrial gas tariff on production costs.",
+   "figure": "EGP 4,000/t",
+   "category": "construction",
+   "sectors": [
+    "cement"
+   ],
+   "source": "News Minimalist (Youm7)",
+   "url": "https://www.newsminimalist.com/articles/egyptian-cement-prices-hold-steady-at-4000-egp-per-ton-28f8b86f",
+   "addedAt": "2026-12-16"
+  },
+  {
    "id": "n-2f1bf37641c9",
    "date": "2026-12-12",
    "title": "Contractor shortage and late payments threaten real estate project delivery",
@@ -89,6 +207,20 @@
    "source": "News Minimalist (citing Shorouk News)",
    "url": "https://www.newsminimalist.com/articles/egypts-contractor-crisis-threatens-real-estate-project-completion-f79ed99e",
    "addedAt": "2026-12-13"
+  },
+  {
+   "id": "n-ff7f1b704732",
+   "date": "2026-12-11",
+   "title": "FRA eases conversion of real estate spin-offs into investment funds",
+   "summary": "FRA board decision 218 of 2026 lets a company created by splitting off a real estate business apply to become a real estate investment fund if the parent has operated for three years, removing the spin-off's own three-year wait. This gives developers a quicker route to monetise assets and raise liquidity.",
+   "figure": "",
+   "category": "construction",
+   "sectors": [
+    "real estate"
+   ],
+   "source": "EnterpriseAM",
+   "url": "https://enterpriseam.com/egypt/2026/12/11/new-fining-powers-a-cyber-framework-and-an-easier-route-to-real-estate-funds/",
+   "addedAt": "2026-12-16"
   },
   {
    "id": "n-cbb85794bfd8",
