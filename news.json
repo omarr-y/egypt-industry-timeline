@@ -1,7 +1,50 @@
 {
- "updated": "2026-12-16",
- "count": 420,
+ "updated": "2026-12-17",
+ "count": 431,
  "items": [
+  {
+   "id": "n-9841a317a794",
+   "date": "2026-12-16",
+   "title": "Home textile exports up 14% to $521m in nine months",
+   "summary": "GOEIC data show home textile exports rose 14% y/y to $521m in January–September 2026 from $456m, and the export council plans an Africa push via Gossoor's branch network. Exporters are asking for faster payment of export-support arrears, a direct claim on the budget's export rebate line.",
+   "figure": "$521m (+14%)",
+   "category": "trade",
+   "sectors": [
+    "textiles"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/trade/2026/12/16/egypts-home-textile-exports-rise-14-to-521mn-as-sector-targets-africa/",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "n-96f204eccd52",
+   "date": "2026-12-16",
+   "title": "TAINLA signs $28m speciality chemicals plant in Sokhna",
+   "summary": "SCZone signed a $28m agreement with TAINLA for an environmentally friendly speciality chemicals facility on 25,000 sqm in the Sokhna Industrial Zone, creating about 450 jobs. It extends the cluster of chemical projects in Sokhna that aim to replace imported inputs.",
+   "figure": "$28m, 450 jobs",
+   "category": "investment",
+   "sectors": [
+    "chemicals"
+   ],
+   "source": "IntelliNews",
+   "url": "https://www.intellinews.com/egypts-sczone-secures-28mn-investment-in-speciality-chemicals-manufacturing/",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "n-4febf02309bb",
+   "date": "2026-12-16",
+   "title": "EU keeps Egypt on approved list for ferrous scrap imports",
+   "summary": "The European Commission listed Egypt among 25 countries allowed to keep buying EU waste, approving ferrous scrap but not aluminium or copper scrap, ahead of the May 2027 ban on exports to non-OECD countries. This removes the risk of losing roughly half of Egypt's ferrous scrap supply, which would have raised steelmakers' input costs and import bill.",
+   "figure": "Ferrous scrap approved",
+   "category": "trade",
+   "sectors": [
+    "steel",
+    "metals"
+   ],
+   "source": "Ahram Online (AFP)",
+   "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586056",
+   "addedAt": "2026-12-17"
+  },
   {
    "id": "n-fbe0858f518b",
    "date": "2026-12-15",
@@ -33,6 +76,21 @@
    "addedAt": "2026-12-16"
   },
   {
+   "id": "n-d7ed61cb2864",
+   "date": "2026-12-15",
+   "title": "CBE caps factory rooftop solar lending at EGP 12.5bn",
+   "summary": "A CBE circular lets banks lend up to EGP 12.5bn at 14% for factory rooftop solar under Shams El-Senaa, with the Finance Ministry paying the gap to the CBE discount rate plus one point, capped at 7.5 points, for up to five years. The cap sets the maximum size of the subsidised loan pool behind the ministry's interest cost.",
+   "figure": "EGP 12.5bn at 14%",
+   "category": "policy",
+   "sectors": [
+    "energy",
+    "manufacturing"
+   ],
+   "source": "The Rio Times",
+   "url": "https://www.riotimesonline.com/egypt-factory-solar-loans-14-percent-central-bank",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "n-baa8416590d4",
    "date": "2026-12-15",
    "title": "QIZ exports up 7.5% to $1.05bn as India–US pact looms",
@@ -61,6 +119,34 @@
    "source": "EnterpriseAM",
    "url": "https://enterpriseam.com/egypt/2026/12/15/dc-congo-eyes-our-contractors-to-turn-its-350-km-river-route-into-a-trade-artery-to-the-atlantic/",
    "addedAt": "2026-12-16"
+  },
+  {
+   "id": "n-277448eae712",
+   "date": "2026-12-15",
+   "title": "Qatar's Sahtna to invest EGP 1bn in Borg El Arab pharma plant",
+   "summary": "Sahtna Group set up Sahtna Pharma to build a pharmaceutical plant in Borg El Arab with an initial EGP 1bn, of which EGP 250m goes to a first phase on 4,200 sqm with liquid and tablet lines. It targets exports to Sudan, Somalia, South Sudan and Uganda, adding to pharma import substitution and export capacity.",
+   "figure": "EGP 1bn (EGP 250m phase 1)",
+   "category": "investment",
+   "sectors": [
+    "pharmaceuticals"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/15/qatars-sahtna-to-invest-egp-1bn-in-pharmaceutical-plant-in-egypt/",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "n-1da7563e86aa",
+   "date": "2026-12-15",
+   "title": "Madinet Masr sees 2027 property price rises capped at 15%",
+   "summary": "Madinet Masr CEO Abdallah Sallam told an investor call that property price increases should not exceed 15% in 2027, after the company raised prices only 5–7% in 2026 as weak purchasing power limited cost pass-through. About 7% of its units due for delivery are delayed.",
+   "figure": "≤15% in 2027",
+   "category": "construction",
+   "sectors": [
+    "real estate"
+   ],
+   "source": "Shary",
+   "url": "https://shary.eg/en/new-post-details/egypt-property-prices-2027-madinet-masr-expects-rises-of-up-to-15",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "n-7dd76950fa7b",
@@ -136,6 +222,20 @@
    "addedAt": "2026-12-15"
   },
   {
+   "id": "n-b6e8f8d1d1c5",
+   "date": "2026-12-13",
+   "title": "Sam Developments launches EGP 1.7bn SOL Square in Fifth Settlement",
+   "summary": "Sam Developments launched SOL Square, a commercial and medical project on a 3,500 sqm plot on Axis 79 in New Cairo, with investments of about EGP 1.7bn and payment plans of six to seven years. It is another non-residential launch in East Cairo as developers stretch instalment terms.",
+   "figure": "EGP 1.7bn",
+   "category": "construction",
+   "sectors": [
+    "real estate"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/13/sam-developments-launches-egp-1-7bn-sol-square-project-in-fifth-settlement/",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "n-5ed000a843de",
    "date": "2026-12-13",
    "title": "Contractors' federation says diesel hike adds pressure, urges arrears payment",
@@ -163,6 +263,20 @@
    "source": "The Middle East Observer",
    "url": "https://meobserver.news/industry/2026/12/13/egypts-rocal-targets-45mn-north-african-expansion-as-it-seeks-to-double-exports/",
    "addedAt": "2026-12-15"
+  },
+  {
+   "id": "n-2772788cbc34",
+   "date": "2026-12-13",
+   "title": "GlobXp Steel and Romania's VIR CO study cold-drawn steel bar plant",
+   "summary": "GlobXp Steel signed an MoU with Romania's VIR CO Industry to assess a two-line cold-drawn steel bar plant in Egypt, with E-JUST running the feasibility study. No investment, capacity, location or timetable was disclosed, and the final decision depends on the study.",
+   "figure": "",
+   "category": "investment",
+   "sectors": [
+    "steel"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/industry/2026/12/13/egypts-globxp-steel-eyes-cold-drawn-steel-plant-with-romanian-partner/",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "n-14658b0ca14f",
@@ -239,6 +353,20 @@
    "addedAt": "2026-12-12"
   },
   {
+   "id": "n-515e2cbd2055",
+   "date": "2026-12-11",
+   "title": "Gas hike adds about EGP 700/t to DRI-based steel costs",
+   "summary": "The December industrial gas tariff rise lifts costs by about EGP 700/t for DRI-based mills, EGP 100/t for EAF mills without DRI and EGP 75/t for rolling mills, sources told SteelOrbis. Weak demand makes mills doubtful they can pass this on, which squeezes margins rather than rebar and construction prices for now.",
+   "figure": "+EGP 700/t (DRI mills)",
+   "category": "construction",
+   "sectors": [
+    "steel"
+   ],
+   "source": "SteelOrbis",
+   "url": "https://www.steelorbis.com/steel-news/latest-news/egypts-dri-based-mills-to-face-higher-costs-amid-gas-and-fuel-tariff-rises-steel-price-hikes-logical-but-doubtful-for-1497477.htm",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "n-b14d031a9f6a",
    "date": "2026-12-10",
    "title": "Sokhna signs $1.4bn factory contracts led by Sailun's second tyre plant",
@@ -284,6 +412,35 @@
    "source": "The Middle East Observer",
    "url": "https://meobserver.news/industry/2026/12/10/egypts-corona-targets-e14mn-manufacturing-expansion-in-2027/",
    "addedAt": "2026-12-12"
+  },
+  {
+   "id": "n-4a4388af8be5",
+   "date": "2026-12-10",
+   "title": "ROCK Developments launches EGP 6bn ROCK CAPITAL II in New Capital",
+   "summary": "ROCK Developments launched ROCK CAPITAL II, a commercial and administrative project on more than 12,000 sqm (up to 30,000 sqm built) on the Mohamed bin Zayed South Axis in the New Administrative Capital, with EGP 6bn in investment and handover targeted for 2030.",
+   "figure": "EGP 6bn",
+   "category": "construction",
+   "sectors": [
+    "real estate"
+   ],
+   "source": "Amwal Al Ghad",
+   "url": "https://amwalalghad.com/lpvq",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "n-47bbeaca6a6a",
+   "date": "2026-12-10",
+   "title": "Industry and traders agree to absorb fuel hike without raising prices",
+   "summary": "After the roughly 10% fuel price rise, PM Madbouly and the Federation of Egyptian Industries and chambers of commerce agreed to keep prices at pre-increase levels, especially before Ramadan. Madbouly said the state has spent over EGP 450bn on energy supply since the fiscal year began, and industry said diesel sells at about one-third of cost.",
+   "figure": "EGP 450bn energy spending",
+   "category": "policy",
+   "sectors": [
+    "manufacturing",
+    "energy"
+   ],
+   "source": "Egyptian Gazette",
+   "url": "https://egyptian-gazette.com/egypt/cabinet-business-community-agree-to-absorb-fuel-price-increases-without-raising-commodity-prices/",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "n-1fcbb942ef74",
