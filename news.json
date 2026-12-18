@@ -1,7 +1,36 @@
 {
- "updated": "2026-12-17",
- "count": 431,
+ "updated": "2026-12-18",
+ "count": 434,
  "items": [
+  {
+   "id": "n-c553b4241700",
+   "date": "2026-12-17",
+   "title": "EGP 1bn programme to turn local brands into manufacturers",
+   "summary": "Industry and Finance ministries launched a five-year EGP 1bn programme to train 7,500 local brands and qualify 1,375 as independent manufacturers, starting with garments. The state covers 50% of factory-space rent for two years plus concessional machinery finance, a direct budget cost.",
+   "figure": "EGP 1bn",
+   "category": "policy",
+   "sectors": [
+    "textiles",
+    "garments"
+   ],
+   "source": "Ahram Online",
+   "url": "https://english.ahram.org.eg/NewsContent/3/12/586116/Business/Economy/Egypt-launches-EGP--bln-programme-to-turn-local-br.aspx",
+   "addedAt": "2026-12-18"
+  },
+  {
+   "id": "n-fab9371f72e6",
+   "date": "2026-12-16",
+   "title": "Cabinet orders 500 locally made railway carriages from NERIC",
+   "summary": "Cabinet authorised Egyptian National Railways to contract the National Egyptian Railway Industries Company for 500 air-conditioned passenger carriages to raise local content, and approved seven hospital projects with 2,080 beds in Minya and Alexandria. Contract values were not disclosed.",
+   "figure": "500 carriages",
+   "category": "investment",
+   "sectors": [
+    "railway equipment"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/16/cabinet-approves-seven-hospital-projects-manufacture-of-500-railway-carriages/",
+   "addedAt": "2026-12-18"
+  },
   {
    "id": "n-9841a317a794",
    "date": "2026-12-16",
@@ -29,6 +58,20 @@
    "source": "IntelliNews",
    "url": "https://www.intellinews.com/egypts-sczone-secures-28mn-investment-in-speciality-chemicals-manufacturing/",
    "addedAt": "2026-12-17"
+  },
+  {
+   "id": "n-6fe8f350b109",
+   "date": "2026-12-16",
+   "title": "Committee moves to reactivate local-product preference in state contracts",
+   "summary": "The reconstituted Egyptian Industrial Product Preference Committee, chaired by Industry Minister Khaled Hashem, reviewed reactivating the law favouring Egyptian-made goods in government procurement, linked to the Qeema certificate and an e-bidding platform. No thresholds or price-preference rates were announced.",
+   "figure": "",
+   "category": "policy",
+   "sectors": [
+    "manufacturing"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/16/egypt-reviews-measures-to-prioritise-locally-made-products-in-government-contracts/",
+   "addedAt": "2026-12-18"
   },
   {
    "id": "n-4febf02309bb",
