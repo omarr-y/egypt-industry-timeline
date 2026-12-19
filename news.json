@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-18",
- "count": 434,
+ "updated": "2026-12-19",
+ "count": 438,
  "items": [
+  {
+   "id": "n-7b1dda2ddc52",
+   "date": "2026-12-18",
+   "title": "Alstom to start €15.35m export rail-wiring plant in Borg El Arab",
+   "summary": "Alstom plans to begin production in January 2027 at its €15.35m railway wiring and cabling plant in New Borg El Arab's free zone, with all initial output exported mainly to Europe and 750 jobs planned. Adds a free-zone, FX-earning rail supply-chain player, though free-zone status limits direct tax revenue.",
+   "figure": "€15.35m",
+   "category": "investment",
+   "sectors": [
+    "railway equipment",
+    "electrical components"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/industry/2026/12/18/alstom-targets-january-production-at-e15-35mn-egyptian-rail-components-plant/",
+   "addedAt": "2026-12-19"
+  },
   {
    "id": "n-c553b4241700",
    "date": "2026-12-17",
@@ -18,6 +33,20 @@
    "addedAt": "2026-12-18"
   },
   {
+   "id": "n-b0013067b8a8",
+   "date": "2026-12-17",
+   "title": "Second mining round awards 26 gold, phosphate and kaolin blocks",
+   "summary": "The mining authority awarded 26 more blocks (17 gold, 6 phosphate, 3 kaolin) to nine investors including AngloGold Ashanti, bringing total awards to 53. No investment commitments were disclosed, so the fiscal payoff from royalties remains uncertain.",
+   "figure": "26 blocks",
+   "category": "policy",
+   "sectors": [
+    "mining"
+   ],
+   "source": "Enterprise",
+   "url": "https://enterpriseam.com/egypt/2026/12/17/mining-authority-awards-26-more-blocks-to-nine-investors-most-of-them-first-round-names/",
+   "addedAt": "2026-12-19"
+  },
+  {
    "id": "n-fab9371f72e6",
    "date": "2026-12-16",
    "title": "Cabinet orders 500 locally made railway carriages from NERIC",
@@ -30,6 +59,20 @@
    "source": "Daily News Egypt",
    "url": "https://dailynewsegypt.com/2026/12/16/cabinet-approves-seven-hospital-projects-manufacture-of-500-railway-carriages/",
    "addedAt": "2026-12-18"
+  },
+  {
+   "id": "n-c6724d6d1231",
+   "date": "2026-12-16",
+   "title": "SCZone signed $16.36bn in investment contracts over four fiscal years",
+   "summary": "SCZone chairman said the zone secured about $16.36bn in actual investment contracts in FY2022/23 to FY2025/26, with 570 projects and 167,190 direct jobs since 2016. SCZone revenue rose from EGP 3.49bn in FY2021/22 to EGP 16.52bn in FY2025/26, relevant to its contribution to public finances.",
+   "figure": "$16.36bn",
+   "category": "investment",
+   "sectors": [
+    "industrial zones"
+   ],
+   "source": "Xinhua (via The Star)",
+   "url": "https://www.thestar.com.my/news/world/2026/12/16/egypt039s-suez-canal-economic-zone-secures-1636-bln-usd-in-investment-contracts-over-4-fiscal-years",
+   "addedAt": "2026-12-19"
   },
   {
    "id": "n-9841a317a794",
@@ -87,6 +130,21 @@
    "source": "Ahram Online (AFP)",
    "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586056",
    "addedAt": "2026-12-17"
+  },
+  {
+   "id": "n-3a52842640c7",
+   "date": "2026-12-16",
+   "title": "Mortgage lenders push to finance off-plan homes",
+   "summary": "Mortgage finance firms want to fund units under construction, which banks cannot do under a 2007 CBE rule, as unsubsidised buyers pay about 24% and the FRA studies funds to buy lenders' portfolios. Subsidised mortgages at 8% and 12% have topped EGP 170bn, a sizeable contingent fiscal cost.",
+   "figure": "EGP 170bn subsidised",
+   "category": "construction",
+   "sectors": [
+    "real estate",
+    "mortgage finance"
+   ],
+   "source": "Enterprise",
+   "url": "https://enterpriseam.com/egypt/hardhats/egypts-mortgage-lenders-want-in-on-off-plan-homes/",
+   "addedAt": "2026-12-19"
   },
   {
    "id": "n-fbe0858f518b",
