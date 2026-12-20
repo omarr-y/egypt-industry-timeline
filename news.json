@@ -1,7 +1,36 @@
 {
- "updated": "2026-12-19",
- "count": 438,
+ "updated": "2026-12-20",
+ "count": 440,
  "items": [
+  {
+   "id": "n-ffd54aa530d0",
+   "date": "2026-12-19",
+   "title": "Housing ministry to finalise real estate market regulation law within weeks",
+   "summary": "The draft law creates an Egyptian Union of Real Estate Developers that classes firms by turnover and caps their activity and land claims, and committees will review developers in arrears, preferring stronger partner investors over land withdrawal. It matters for stalled projects, buyer protection and state land receivables.",
+   "figure": "",
+   "category": "construction",
+   "sectors": [
+    "real estate"
+   ],
+   "source": "Afreeque (citing Vetogate)",
+   "url": "https://afreeque.com/en/news/egypt-to-finalise-its-real-estate-market-law-within-weeks",
+   "addedAt": "2026-12-20"
+  },
+  {
+   "id": "n-3c5c20eace87",
+   "date": "2026-12-19",
+   "title": "PM opens TMG's Noor city after EGP 240bn invested in four years",
+   "summary": "Talaat Moustafa Group says it has invested EGP 240bn in Noor (Capital Gardens) over four years, with 10,000 apartments and 1,000 villas finished and 12,000 apartments plus 1,500 villas under construction. Under the EGP 74bn state contract the state's in-kind share is put at about EGP 300bn today, and TMG says it has paid EGP 40bn in taxes, a sizeable public-land revenue and tax angle.",
+   "figure": "EGP 240bn",
+   "category": "construction",
+   "sectors": [
+    "real estate",
+    "housing"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/19/hisham-talaat-moustafa-noor-investment-reached-egp-240bn-in-four-years/",
+   "addedAt": "2026-12-20"
+  },
   {
    "id": "n-7b1dda2ddc52",
    "date": "2026-12-18",
