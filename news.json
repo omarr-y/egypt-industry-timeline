@@ -1,7 +1,66 @@
 {
- "updated": "2026-12-20",
- "count": 440,
+ "updated": "2026-12-21",
+ "count": 446,
  "items": [
+  {
+   "id": "n-bf3ae1a176f9",
+   "date": "2026-12-20",
+   "title": "Top developers offer zero-down payments, 16-year plans, 50% discounts",
+   "summary": "Six major developers, including TMG, SODIC and Hassan Allam Properties, launched year-end offers with down payments of 2.5% or less, instalments up to 16 years and cash discounts up to 50%. Signals weakening demand and rising developer financing risk without cutting list prices.",
+   "figure": "up to 16 years",
+   "category": "construction",
+   "sectors": [
+    "real estate"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/20/egypts-leading-developers-offer-zero-down-payment-deals-discounts-of-up-to-50/",
+   "addedAt": "2026-12-21"
+  },
+  {
+   "id": "n-51f7fc9f4c68",
+   "date": "2026-12-20",
+   "title": "PM expects 115 housing-developer partnerships to return over EGP 1tn",
+   "summary": "Madbouly said 115 partnerships between the Housing Ministry and private developers should yield more than EGP 1tn at current valuations, versus under a tenth of that from outright land sales. Shows the state shifting from land sales to in-kind revenue shares, which changes the timing and form of non-tax receipts.",
+   "figure": "EGP 1tn",
+   "category": "construction",
+   "sectors": [
+    "real estate",
+    "housing"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/real-estate/2026/12/20/egypt-expects-over-egp-1tn-in-returns-from-115-real-estate-partnerships/",
+   "addedAt": "2026-12-21"
+  },
+  {
+   "id": "n-467df17e151e",
+   "date": "2026-12-20",
+   "title": "ELARABY fridge plant at 1.2m units; EgiFix plans EGP 800m expansion",
+   "summary": "On a Menoufeya tour the PM visited ELARABY's Quesna refrigerator complex (1.2m units/year at full capacity, 80–90% local content) and EgiFix Medical, which plans over EGP 800m of expansion and exports about $5m to Europe. Local-content push in appliances bears on the import bill.",
+   "figure": "EGP 800m",
+   "category": "investment",
+   "sectors": [
+    "home appliances",
+    "medical devices"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/20/madbouly-inspects-industrial-agricultural-storage-and-education-projects-in-menoufeya/",
+   "addedAt": "2026-12-21"
+  },
+  {
+   "id": "n-18b67708f2e8",
+   "date": "2026-12-20",
+   "title": "Qatari Diar awards Hassan Allam EGP 16bn CityGate construction contracts",
+   "summary": "Two contracts worth EGP 16.04bn cover 940 apartments (EGP 10.04bn, 38 months) and a 246-unit office district (EGP 6bn, 30 months) at CityGate, New Cairo. A large private contract award that supports contractor activity and building-materials demand outside state budget channels.",
+   "figure": "EGP 16.04bn",
+   "category": "construction",
+   "sectors": [
+    "contractors",
+    "real estate"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/20/qatari-diar-hassan-allam-construction-sign-egp-16-04bn-contracts-for-citygate/",
+   "addedAt": "2026-12-21"
+  },
   {
    "id": "n-ffd54aa530d0",
    "date": "2026-12-19",
@@ -15,6 +74,20 @@
    "source": "Afreeque (citing Vetogate)",
    "url": "https://afreeque.com/en/news/egypt-to-finalise-its-real-estate-market-law-within-weeks",
    "addedAt": "2026-12-20"
+  },
+  {
+   "id": "n-8d197c2215cf",
+   "date": "2026-12-19",
+   "title": "FPi plans 260m-unit sterile drugs plant replacing $170m of imports",
+   "summary": "Future Pharmaceutical Industries' Future Pro project targets 260m units a year of sterile products by end-2027, against about $170m in annual imports; Macro Group reports exports up 88% in 2026. Import substitution in pharma eases FX demand.",
+   "figure": "$170m imports",
+   "category": "investment",
+   "sectors": [
+    "pharmaceuticals"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/19/egypts-pm-reviews-pharmaceutical-industry-expansion-plans-to-cut-imports-boost-exports/",
+   "addedAt": "2026-12-21"
   },
   {
    "id": "n-3c5c20eace87",
@@ -174,6 +247,21 @@
    "source": "Enterprise",
    "url": "https://enterpriseam.com/egypt/hardhats/egypts-mortgage-lenders-want-in-on-off-plan-homes/",
    "addedAt": "2026-12-19"
+  },
+  {
+   "id": "n-fc4cb2d1eaee",
+   "date": "2026-12-15",
+   "title": "CBAM costs for Egyptian exporters still unclear as EU reform stalls",
+   "summary": "With no written EU exemption yet, Egypt faces up to about $317m a year in losses if exporters fail to comply, $236m of it in steel and iron; certificate purchases for 2026 imports start February 2027. A risk to building-materials export earnings, the largest non-oil export group.",
+   "figure": "$317m/yr",
+   "category": "trade",
+   "sectors": [
+    "steel",
+    "aluminium"
+   ],
+   "source": "Enterprise",
+   "url": "https://enterpriseam.com/egypt/goinggreens/the-eu-carbon-market-impasse-leaves-cbam-costs-unclear-for-egyptian-exporters-as-cairo-seeks-more-time/",
+   "addedAt": "2026-12-21"
   },
   {
    "id": "n-fbe0858f518b",
