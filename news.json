@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-21",
- "count": 446,
+ "updated": "2026-12-22",
+ "count": 450,
  "items": [
+  {
+   "id": "n-80465b698b9c",
+   "date": "2026-12-21",
+   "title": "BakeLand builds 15,000 sqm 10th of Ramadan factory to quadruple capacity",
+   "summary": "Bakery-ingredients maker BakeLand Egypt (RMC Group) is building a 15,000 sqm plant whose first phase quadruples capacity, with exports at 35% of output in 2026 and a 55% target by 2030. An example of export-led food-processing expansion feeding the non-oil export push.",
+   "figure": "4x capacity",
+   "category": "investment",
+   "sectors": [
+    "food processing"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/industry/2026/12/21/bakeland-egypt-builds-new-factory-to-quadruple-capacity-targets-55-export-share/",
+   "addedAt": "2026-12-22"
+  },
+  {
+   "id": "n-6bc18e1850d0",
+   "date": "2026-12-21",
+   "title": "Pharma chamber expects EGP 75bn new sector investment in 2027",
+   "summary": "The pharma chamber head expects about EGP 75bn of new investment in 2027 and exports near $2bn in 2026 (from $1.52bn in 2025), while the EDA puts 2026 domestic sales near EGP 460bn. Imports still cover about 9% of needs, so import substitution could ease FX demand.",
+   "figure": "EGP 75bn",
+   "category": "investment",
+   "sectors": [
+    "pharmaceuticals"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/pharmaceuticals/2026/12/21/egypts-pharmaceutical-sector-eyes-egp75bn-in-new-investment-in-2027/",
+   "addedAt": "2026-12-22"
+  },
   {
    "id": "n-bf3ae1a176f9",
    "date": "2026-12-20",
@@ -177,6 +205,20 @@
    "addedAt": "2026-12-19"
   },
   {
+   "id": "n-a3963b1019be",
+   "date": "2026-12-16",
+   "title": "Decree 559 overhauls registry of foreign factories exporting to Egypt",
+   "summary": "Investment and Foreign Trade Minister Farid amended Decree 43 of 2016: GOEIC must reject applications within 5 working days or registration stands, and trademark licensees can now register. Faster import approvals cut friction for manufacturers' imported inputs but also ease entry for competing imports.",
+   "figure": "5 working days",
+   "category": "trade",
+   "sectors": [
+    "imports"
+   ],
+   "source": "Amwal Al Ghad",
+   "url": "https://amwalalghad.com/q2q9",
+   "addedAt": "2026-12-22"
+  },
+  {
    "id": "n-9841a317a794",
    "date": "2026-12-16",
    "title": "Home textile exports up 14% to $521m in nine months",
@@ -322,6 +364,20 @@
    "source": "The Middle East Observer",
    "url": "https://meobserver.news/trade/2026/12/15/india-and-us-advance-trade-pact-targeting-500bn-by-2030/",
    "addedAt": "2026-12-16"
+  },
+  {
+   "id": "n-950ee7275fbd",
+   "date": "2026-12-15",
+   "title": "Ground and Sky launches Taif in Sheikh Zayed targeting EGP 3bn",
+   "summary": "Ground and Sky Developments launched Taif, a 10-feddan project in Sheikh Zayed, targeting sales above EGP 3bn with completion in 3.5 years and payment plans up to 10 years. Long instalment terms show developers leaning on extended credit to sustain sales.",
+   "figure": "EGP 3bn",
+   "category": "construction",
+   "sectors": [
+    "real estate"
+   ],
+   "source": "Egygate News",
+   "url": "https://www.egygatenews.com/2026/12/ground-and-sky-launches-taif-project-in.html",
+   "addedAt": "2026-12-22"
   },
   {
    "id": "n-7c59f68d423c",
