@@ -1,7 +1,94 @@
 {
- "updated": "2026-12-22",
- "count": 450,
+ "updated": "2026-12-23",
+ "count": 459,
  "items": [
+  {
+   "id": "n-ad66a73f7d76",
+   "date": "2026-12-23",
+   "title": "Scatec-led MoUs for two desalination plants costing about $2bn",
+   "summary": "Scatec and partners signed four MoUs for 1.9m cbm/day of desalination at Ataqa and Port Said (about $2bn per Cabinet), with an Arab Contractors-led EPC group and a NanoH2O membrane factory. Capacity would exceed the current 1.4m cbm/day fleet. These are MoUs, with no financing or tariff terms yet.",
+   "figure": "$2bn",
+   "category": "construction",
+   "sectors": [
+    "infrastructure",
+    "contractors"
+   ],
+   "source": "EnterpriseAM",
+   "url": "https://enterpriseam.com/egypt/2026/12/23/scatec-and-partners-plan-two-desalination-plants-with-more-capacity-than-our-current-fleet/",
+   "addedAt": "2026-12-23"
+  },
+  {
+   "id": "n-50c675eb0bbe",
+   "date": "2026-12-23",
+   "title": "HSBC: Egypt has $109.5bn in unawarded infrastructure projects",
+   "summary": "HSBC counts $109.5bn of unawarded Egyptian infrastructure projects, led by energy and power ($75.4bn) and transport ($26.7bn), about 13% of the MENAT pipeline. Converting it into awards depends on bankable PPP structures, which matters for contingent liabilities and future construction activity.",
+   "figure": "$109.5bn",
+   "category": "construction",
+   "sectors": [
+    "infrastructure"
+   ],
+   "source": "EnterpriseAM",
+   "url": "https://enterpriseam.com/egypt/2026/12/23/our-usd-109-5-bn-infrastructure-pipeline-will-need-good-structuring-to-reach-award-hsbc-says/",
+   "addedAt": "2026-12-23"
+  },
+  {
+   "id": "n-3ae98efad376",
+   "date": "2026-12-23",
+   "title": "Morocco recommends five-year extension of 28.13% duty on Egyptian blockboard",
+   "summary": "Morocco's trade ministry recommends keeping its 28.13% anti-dumping duty on Egyptian blockboard for five more years, after duties on PVC and galvanized wire this year. Morocco bought $1.1bn of Egyptian goods in 2024, so repeated trade remedies threaten a key African export market.",
+   "figure": "28.13%",
+   "category": "trade",
+   "sectors": [
+    "wood products"
+   ],
+   "source": "EnterpriseAM",
+   "url": "https://enterpriseam.com/egypt/2026/12/23/morocco-moves-to-extend-28-13-anti-dumping-duty-on-egyptian-blockboard-for-five-more-years/",
+   "addedAt": "2026-12-23"
+  },
+  {
+   "id": "n-c7e4a12b5f5f",
+   "date": "2026-12-22",
+   "title": "Russian Industrial Zone signs first two tenants, Orgkhim and Akron",
+   "summary": "Orgkhim (process oils, 30,000 t/yr) and Akron Holding (copper rod up to 40,000 t/yr, oil cable) signed site-study agreements for the 50-hectare Russian Industrial Zone in Sokhna. No investment figures or start dates yet, and operations are targeted for 2030.",
+   "figure": "50 ha",
+   "category": "investment",
+   "sectors": [
+    "chemicals",
+    "metals",
+    "cables"
+   ],
+   "source": "EnterpriseAM",
+   "url": "https://enterpriseam.com/egypt/2026/12/22/russian-industrial-zone-has-its-first-two-tenants-but-what-they-have-signed-is-a-site-study/",
+   "addedAt": "2026-12-23"
+  },
+  {
+   "id": "n-31b5f1a26f19",
+   "date": "2026-12-22",
+   "title": "Cleopatra Group invests EGP 100m in first pharmaceutical factory",
+   "summary": "Cleopatra Group plans to invest EGP 100m in its first pharmaceutical plant in 6th of October City, targeting an opening in January 2027. It is a small addition to drug localisation by a group diversifying its industrial activities.",
+   "figure": "EGP 100m",
+   "category": "investment",
+   "sectors": [
+    "pharmaceuticals"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/business-economix/2026/12/22/cleopatra-group-to-invest-egp100mn-in-its-first-pharmaceutical-factory/",
+   "addedAt": "2026-12-23"
+  },
+  {
+   "id": "n-a99aa124159c",
+   "date": "2026-12-21",
+   "title": "MAFI's $200m Sadat City food complex to start January 2027",
+   "summary": "Abu Hashima's MAFI will start commercial operations at its $200m food-processing complex in Sadat City in January 2027, with over 100,000 tonnes/year first-phase capacity and a full-export target. It is a sizeable new source of non-oil exports and about 7,000 jobs.",
+   "figure": "$200m",
+   "category": "investment",
+   "sectors": [
+    "food processing"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/business-economix/industry-insights/2026/12/21/abu-hashima-announces-january-launch-for-mafis-200mn-food-processing-complex/",
+   "addedAt": "2026-12-23"
+  },
   {
    "id": "n-80465b698b9c",
    "date": "2026-12-21",
@@ -29,6 +116,21 @@
    "source": "The Middle East Observer",
    "url": "https://meobserver.news/pharmaceuticals/2026/12/21/egypts-pharmaceutical-sector-eyes-egp75bn-in-new-investment-in-2027/",
    "addedAt": "2026-12-22"
+  },
+  {
+   "id": "n-524b7bf9ad00",
+   "date": "2026-12-21",
+   "title": "Aeolus tenders $398m truck tyre plant in Alexandria's Amreya",
+   "summary": "China's Aeolus launched a tender for a $398m (CNY 2.67bn) tyre project in Amreya, Alexandria, with capacity of 1.56m tyres/year, mainly truck and bus. Construction is expected to take about 20 months, adding to the tyre localisation wave alongside Sailun and Prometeon.",
+   "figure": "$398m",
+   "category": "investment",
+   "sectors": [
+    "tyres",
+    "automotive"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/industry/2026/12/21/aeolus-launches-tender-for-398mn-tyre-manufacturing-project-in-egypt/",
+   "addedAt": "2026-12-23"
   },
   {
    "id": "n-bf3ae1a176f9",
@@ -104,6 +206,20 @@
    "addedAt": "2026-12-20"
   },
   {
+   "id": "n-f2487cc5a408",
+   "date": "2026-12-19",
+   "title": "Fort Capital plans $250m French fries complex in Ain Sokhna",
+   "summary": "Fort Capital Group plans to invest up to $250m in a frozen French fries complex in Ain Sokhna with 150,000 tonnes/year first-phase capacity, targeting about 600,000 tonnes by 2032. Adds export-oriented food-processing capacity and FX earnings.",
+   "figure": "$250m",
+   "category": "investment",
+   "sectors": [
+    "food processing"
+   ],
+   "source": "PotatoPro (citing Arab Finance)",
+   "url": "https://www.potatopro.com/node/180996",
+   "addedAt": "2026-12-23"
+  },
+  {
    "id": "n-8d197c2215cf",
    "date": "2026-12-19",
    "title": "FPi plans 260m-unit sterile drugs plant replacing $170m of imports",
@@ -146,6 +262,21 @@
    "source": "The Middle East Observer",
    "url": "https://meobserver.news/industry/2026/12/18/alstom-targets-january-production-at-e15-35mn-egyptian-rail-components-plant/",
    "addedAt": "2026-12-19"
+  },
+  {
+   "id": "n-fea53dd3854f",
+   "date": "2026-12-17",
+   "title": "Fertiliser plants to resume subsidised supply; Finance covers EGP 2,000/t gap",
+   "summary": "The 45-day fertiliser trial (gas raised to $12.75/MMBtu) was amended, so factories resume their quota to the Agriculture Ministry at market-based prices while farmers still pay about EGP 4,500/t. The Finance Ministry covers the EGP 2,000/t gap, a new budget cost to weigh against gas savings.",
+   "figure": "EGP 2,000/t",
+   "category": "policy",
+   "sectors": [
+    "fertilizers",
+    "energy"
+   ],
+   "source": "Mada Masr",
+   "url": "https://www.madamasr.com/en/2026/12/17/news/u/to-cut-spending-on-energy-govt-negotiates-trial-change-in-fertilizer-subsidy-system-with-factories/",
+   "addedAt": "2026-12-23"
   },
   {
    "id": "n-c553b4241700",
