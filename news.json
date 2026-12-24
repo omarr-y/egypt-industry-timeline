@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23",
- "count": 459,
+ "updated": "2026-12-24",
+ "count": 468,
  "items": [
   {
    "id": "n-ad66a73f7d76",
@@ -16,6 +16,36 @@
    "source": "EnterpriseAM",
    "url": "https://enterpriseam.com/egypt/2026/12/23/scatec-and-partners-plan-two-desalination-plants-with-more-capacity-than-our-current-fleet/",
    "addedAt": "2026-12-23"
+  },
+  {
+   "id": "n-7252a76c0e9b",
+   "date": "2026-12-23",
+   "title": "Cabinet approves customs law changes to cut clearance to two days",
+   "summary": "Cabinet approved amendments to Customs Law 207 of 2020 aiming to cut average clearance from five days to two, limit investors' criminal liability for staff smuggling and raise some recurring fines. Faster clearance lowers input costs for import-dependent manufacturers.",
+   "figure": "5 to 2 days",
+   "category": "policy",
+   "sectors": [
+    "customs",
+    "manufacturing"
+   ],
+   "source": "Ahram Online",
+   "url": "https://english.ahram.org.eg/News/586572.aspx",
+   "addedAt": "2026-12-24"
+  },
+  {
+   "id": "n-5ca7c9214943",
+   "date": "2026-12-23",
+   "title": "Cabinet approves new criteria for private free zone projects",
+   "summary": "Cabinet approved a revised framework for private free zones, with new acceptance criteria on jobs, technology, foreign financing and location. Free zones ran a $2bn FX surplus and made $6.1bn of industrial exports in FY2025/26, a sizeable tax-expenditure regime now facing tighter screening.",
+   "figure": "$2bn FX surplus",
+   "category": "policy",
+   "sectors": [
+    "free zones",
+    "manufacturing"
+   ],
+   "source": "Amwal Al Ghad",
+   "url": "https://en.amwalalghad.com/egypt-approves-updated-framework-for-private-free-zones/",
+   "addedAt": "2026-12-24"
   },
   {
    "id": "n-50c675eb0bbe",
@@ -46,6 +76,21 @@
    "addedAt": "2026-12-23"
   },
   {
+   "id": "n-f37766fbc5e5",
+   "date": "2026-12-22",
+   "title": "EU amends CBAM default carbon values for Egyptian iron and steel",
+   "summary": "The European Commission adopted revised CBAM default values for Egyptian iron and steel, applying to imports from 1 January 2027, while the default mark-up doubles to 20% in 2027 and 30% from 2028. This raises carbon costs for steel exporters to the EU unless they report actual emissions.",
+   "figure": "20% mark-up in 2027",
+   "category": "trade",
+   "sectors": [
+    "steel",
+    "iron"
+   ],
+   "source": "EnterpriseAM",
+   "url": "https://enterpriseam.com/egypt/2026/12/22/735410/",
+   "addedAt": "2026-12-24"
+  },
+  {
    "id": "n-c7e4a12b5f5f",
    "date": "2026-12-22",
    "title": "Russian Industrial Zone signs first two tenants, Orgkhim and Akron",
@@ -62,6 +107,21 @@
    "addedAt": "2026-12-23"
   },
   {
+   "id": "n-601d37d30d22",
+   "date": "2026-12-22",
+   "title": "Giza Cables signs MoU for cable and pole complex in Mauritania",
+   "summary": "A Giza Cables subsidiary signed an MoU with Mauritania's state utility SOMELEC for a Nouakchott complex making electrical cables and concrete poles, witnessed by the industry minister. No investment figure was given; it is part of an Egyptian push into African markets.",
+   "figure": "",
+   "category": "investment",
+   "sectors": [
+    "cables",
+    "electrical equipment"
+   ],
+   "source": "Ahram Online",
+   "url": "https://english.ahram.org.eg/News/586484.aspx",
+   "addedAt": "2026-12-24"
+  },
+  {
    "id": "n-31b5f1a26f19",
    "date": "2026-12-22",
    "title": "Cleopatra Group invests EGP 100m in first pharmaceutical factory",
@@ -74,6 +134,34 @@
    "source": "The Middle East Observer",
    "url": "https://meobserver.news/business-economix/2026/12/22/cleopatra-group-to-invest-egp100mn-in-its-first-pharmaceutical-factory/",
    "addedAt": "2026-12-23"
+  },
+  {
+   "id": "n-081b96912b0b",
+   "date": "2026-12-22",
+   "title": "Sisi tells Suez Canal Authority to grow shipyard revenue to match transits",
+   "summary": "Sisi directed the SCA to raise revenue from its shipyards and subsidiaries to match canal transit income; the SCA plans to double yard capacity to two vessels a month for domestic and export orders. Two tugboats are due for delivery to Italy's NERI Group.",
+   "figure": "2 vessels/month",
+   "category": "investment",
+   "sectors": [
+    "shipbuilding"
+   ],
+   "source": "Ahram Online",
+   "url": "https://english.ahram.org.eg/News/586493.aspx",
+   "addedAt": "2026-12-24"
+  },
+  {
+   "id": "n-c9512c141569",
+   "date": "2026-12-21",
+   "title": "Industry ministry launches unified digital platform with six services for manufacturers",
+   "summary": "The platform offers AI industrial guidance, complaint tracking, a database of local inputs, a digital marketplace, quick AI feasibility studies and matching of distressed factories with financiers or investors. It aims to deepen local supply chains and restore idle capacity.",
+   "figure": "6 services",
+   "category": "policy",
+   "sectors": [
+    "manufacturing"
+   ],
+   "source": "Ahram Online",
+   "url": "https://english.ahram.org.eg/News/586381.aspx",
+   "addedAt": "2026-12-24"
   },
   {
    "id": "n-a99aa124159c",
@@ -350,6 +438,21 @@
    "addedAt": "2026-12-22"
   },
   {
+   "id": "n-9aff2bc6a381",
+   "date": "2026-12-16",
+   "title": "Social Housing Fund to offer 19,000 units with private developers",
+   "summary": "The Social Housing and Mortgage Finance Fund plans to offer 19,000 units built with private developers before year-end (17 plots offered, 137 applications), plus 3,754 units in Port Said. Shifting construction to private partners eases direct public spending on housing.",
+   "figure": "19,000 units",
+   "category": "construction",
+   "sectors": [
+    "housing",
+    "mortgage"
+   ],
+   "source": "SEE News",
+   "url": "https://see.news/egypt-social-housing-fund-new-offerings-51144-units",
+   "addedAt": "2026-12-24"
+  },
+  {
    "id": "n-9841a317a794",
    "date": "2026-12-16",
    "title": "Home textile exports up 14% to $521m in nine months",
@@ -452,6 +555,21 @@
    "addedAt": "2026-12-16"
   },
   {
+   "id": "n-db1bc0f8f556",
+   "date": "2026-12-15",
+   "title": "Industry minister targets 1,000 village factories and unified testing platform",
+   "summary": "Presenting Industrial Strategy 2030, the minister announced a unified lab and testing platform, origin checks on imported inputs, rent-to-own industrial land, and a Productive Village plan for 1,000 industrial projects by 2030.",
+   "figure": "1,000 village projects",
+   "category": "policy",
+   "sectors": [
+    "manufacturing",
+    "smes"
+   ],
+   "source": "Egypt Independent",
+   "url": "https://www.egyptindependent.com/egypt-to-launch-unified-platform-for-industrial-testing-laboratory-services-soon/",
+   "addedAt": "2026-12-24"
+  },
+  {
    "id": "n-d90f7c8181c0",
    "date": "2026-12-15",
    "title": "Shams El-Senaa rooftop solar scheme receives 43 factory applications",
@@ -552,6 +670,21 @@
    "source": "Shary",
    "url": "https://shary.eg/en/new-post-details/egypt-property-prices-2027-madinet-masr-expects-rises-of-up-to-15",
    "addedAt": "2026-12-17"
+  },
+  {
+   "id": "n-1b1209f06522",
+   "date": "2026-12-15",
+   "title": "Rebar and cement prices ease in mid-December despite fuel hike",
+   "summary": "On 15 December investment-grade rebar fell EGP 192 to EGP 39,045/t and Ezz to EGP 41,854/t, while grey cement fell 2.8% to EGP 3,934/t. Weak demand is offsetting higher energy costs, easing input costs for contractors and state projects.",
+   "figure": "Rebar EGP 39,045/t",
+   "category": "construction",
+   "sectors": [
+    "steel",
+    "cement"
+   ],
+   "source": "SEE News",
+   "url": "https://see.news/from-gold-to-steel-and-cement-how-are-fed-decisions-transmitted-to-prices-in-egypt",
+   "addedAt": "2026-12-24"
   },
   {
    "id": "n-7dd76950fa7b",
