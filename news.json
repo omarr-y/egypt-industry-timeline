@@ -1,7 +1,50 @@
 {
- "updated": "2026-12-24",
- "count": 468,
+ "updated": "2026-12-25",
+ "count": 475,
  "items": [
+  {
+   "id": "n-c206f0e5e6a6",
+   "date": "2026-12-24",
+   "title": "Economic Transformation Programme 2027-2030 launched, targets 7% growth",
+   "summary": "PM Madbouly launched the final National Economic Transformation Programme, targeting about 7% growth by 2030, an investment rate near 20% (from 12.7%) with a 67% private share, and tax revenue up to 15% of GDP from 13%. Interest payments are to fall from 68% to 43% of revenues, the key fiscal anchor alongside industry as a target sector.",
+   "figure": "7% growth by 2030",
+   "category": "policy",
+   "sectors": [
+    "cross-sector"
+   ],
+   "source": "Ahram Online",
+   "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586625",
+   "addedAt": "2026-12-25"
+  },
+  {
+   "id": "n-86041cf716fb",
+   "date": "2026-12-24",
+   "title": "Titan Egypt to burn Suez Canal ship waste in cement kilns",
+   "summary": "Titan Egypt's waste unit GAEA agreed with Antipollution Egypt to co-process Suez Canal ship waste as kiln fuel; Titan says its Alexandria plant already meets close to 40% of fuel needs with alternative fuels from about 200k tons of waste. Fuel substitution reduces cement makers' exposure to rising energy prices.",
+   "figure": "~40% alternative fuel",
+   "category": "investment",
+   "sectors": [
+    "cement"
+   ],
+   "source": "EnterpriseAM",
+   "url": "https://enterpriseam.com/egypt/2026/12/24/titan-egypt-to-burn-suez-canal-ship-waste-as-fuel-in-its-cement-kilns/",
+   "addedAt": "2026-12-25"
+  },
+  {
+   "id": "n-3beb2c1d452d",
+   "date": "2026-12-24",
+   "title": "Origin Group to assemble Chinese SZGH industrial robots from 2027",
+   "summary": "Local engineering firm Origin Group signed a four-year partnership with China's Shenzhen Guanhong Automation (SZGH) to assemble industrial robots for welding, cutting and pick-and-place in Egypt from early 2027, targeting 50% local content by 2030. It adds to the localisation push into machinery and automation that would otherwise be imported.",
+   "figure": "50% local content by 2030",
+   "category": "investment",
+   "sectors": [
+    "machinery",
+    "robotics"
+   ],
+   "source": "EnterpriseAM",
+   "url": "https://enterpriseam.com/egypt/2026/12/24/origin-group-to-assemble-chinese-robots-here-from-early-2027-targeting-50-local-content-by-2030/",
+   "addedAt": "2026-12-25"
+  },
   {
    "id": "n-ad66a73f7d76",
    "date": "2026-12-23",
@@ -16,6 +59,20 @@
    "source": "EnterpriseAM",
    "url": "https://enterpriseam.com/egypt/2026/12/23/scatec-and-partners-plan-two-desalination-plants-with-more-capacity-than-our-current-fleet/",
    "addedAt": "2026-12-23"
+  },
+  {
+   "id": "n-a5f60933e1a1",
+   "date": "2026-12-23",
+   "title": "Ataqa wins cabinet approval for 500k-ton billet licence, EGP 725.3m",
+   "summary": "Misr National Steel (Ataqa) received cabinet approval for a 500,000 t/yr continuous-casting billet licence worth EGP 725.3m, with 20% due within a month and the rest in four annual instalments plus the CBE discount rate. Licence fees are non-tax revenue for the state, and new melting capacity should cut reliance on imported billet.",
+   "figure": "EGP 725.3m",
+   "category": "investment",
+   "sectors": [
+    "steel"
+   ],
+   "source": "Amwal Al Ghad",
+   "url": "https://amwalalghad.com/2026/12/23/%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9-%d9%84%d9%84%d8%b5%d9%84%d8%a8-%d8%aa%d8%ad%d8%b5%d9%84-%d8%b9%d9%84%d9%89-%d9%85%d9%88%d8%a7%d9%81%d9%82%d8%a9-%d9%85%d8%ac%d9%84%d8%b3-%d8%a7/",
+   "addedAt": "2026-12-25"
   },
   {
    "id": "n-7252a76c0e9b",
@@ -60,6 +117,21 @@
    "source": "EnterpriseAM",
    "url": "https://enterpriseam.com/egypt/2026/12/23/our-usd-109-5-bn-infrastructure-pipeline-will-need-good-structuring-to-reach-award-hsbc-says/",
    "addedAt": "2026-12-23"
+  },
+  {
+   "id": "n-4bae21d8fdac",
+   "date": "2026-12-23",
+   "title": "AOI launches Cleo brand of locally made pumps",
+   "summary": "The Arab Organization for Industrialization launched Cleo, five pump models built at its Engine Factory, aiming for 100% local manufacturing in 2027 to supply Housing Ministry projects and export. Local supply for state water projects could trim import spending in public investment.",
+   "figure": "100% local by 2027",
+   "category": "investment",
+   "sectors": [
+    "engineering",
+    "pumps"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/23/arab-organisation-for-industrialisation-launches-cleo-brand-of-locally-made-pumps/",
+   "addedAt": "2026-12-25"
   },
   {
    "id": "n-3ae98efad376",
@@ -134,6 +206,23 @@
    "source": "The Middle East Observer",
    "url": "https://meobserver.news/business-economix/2026/12/22/cleopatra-group-to-invest-egp100mn-in-its-first-pharmaceutical-factory/",
    "addedAt": "2026-12-23"
+  },
+  {
+   "id": "n-238349ce7194",
+   "date": "2026-12-22",
+   "title": "Egypt studies carbon capture pilot for steel, cement, fertilisers",
+   "summary": "The Petroleum Ministry is studying a pilot to capture CO2 from steel, fertiliser, cement and petrochemical plants and store it in depleted oil and gas wells. The aim is to soften EU CBAM costs on Egypt's heavy-industry exports as the mechanism enters its definitive phase; no cost was given.",
+   "figure": "",
+   "category": "policy",
+   "sectors": [
+    "steel",
+    "cement",
+    "fertilisers",
+    "petrochemicals"
+   ],
+   "source": "Amwal Al Ghad",
+   "url": "https://en.amwalalghad.com/egypt-studies-carbon-capture-pilot-for-energy-intensive-industries/",
+   "addedAt": "2026-12-25"
   },
   {
    "id": "n-081b96912b0b",
@@ -394,6 +483,21 @@
    "source": "Enterprise",
    "url": "https://enterpriseam.com/egypt/2026/12/17/mining-authority-awards-26-more-blocks-to-nine-investors-most-of-them-first-round-names/",
    "addedAt": "2026-12-19"
+  },
+  {
+   "id": "n-23d886c43b95",
+   "date": "2026-12-17",
+   "title": "Hassan Allam wins Zenein wastewater plant expansion contract",
+   "summary": "A Hassan Allam Construction and METIPRO joint venture won a contract from the Construction Authority for Potable Water and Wastewater to expand the Zenein treatment plant from 330,000 to 430,000 m3/day; no value was disclosed. It is state-funded infrastructure work feeding contractor order books.",
+   "figure": "430,000 m3/day",
+   "category": "construction",
+   "sectors": [
+    "infrastructure",
+    "contractors"
+   ],
+   "source": "Hassan Allam Holding",
+   "url": "https://www.hassanallam.com/news/hassan-allam-holding-secures-contract-to-upgrade-and-expand-zenein-wastewater-treatment-plant",
+   "addedAt": "2026-12-25"
   },
   {
    "id": "n-fab9371f72e6",
