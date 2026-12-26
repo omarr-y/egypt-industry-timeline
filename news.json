@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-25",
- "count": 475,
+ "updated": "2026-12-26",
+ "count": 477,
  "items": [
+  {
+   "id": "n-f44cd3cb5c12",
+   "date": "2026-12-24",
+   "title": "PM rules out January fuel hike; pricing committee meets end-March",
+   "summary": "Madbouly said the state will keep carrying most of the cost of subsidised energy for households and factories. Gas goes to power plants at $4/MMBtu against a blended cost above $12 (imports above $25), and the fuel pricing committee meets only at end-March. That keeps factory energy costs steady for now but leaves the subsidy gap on the budget.",
+   "figure": "$4 vs $12+/MMBtu",
+   "category": "policy",
+   "sectors": [
+    "energy",
+    "manufacturing"
+   ],
+   "source": "Egyptian Gazette",
+   "url": "https://egyptian-gazette.com/egypt/state-to-continue-shouldering-main-burden-of-subsidised-energy-for-citizens-factories/",
+   "addedAt": "2026-12-26"
+  },
   {
    "id": "n-c206f0e5e6a6",
    "date": "2026-12-24",
@@ -44,6 +59,20 @@
    "source": "EnterpriseAM",
    "url": "https://enterpriseam.com/egypt/2026/12/24/origin-group-to-assemble-chinese-robots-here-from-early-2027-targeting-50-local-content-by-2030/",
    "addedAt": "2026-12-25"
+  },
+  {
+   "id": "n-c254b427323f",
+   "date": "2026-12-23",
+   "title": "Cabinet allocates 6,531 feddans in Al-Saff for Giza industrial zone",
+   "summary": "The cabinet approved a draft presidential decree giving Giza governorate 6,531.69 feddans (about 27.4 sq km) of state land in Al-Saff to set up a new industrial zone. This adds a large land bank south of Cairo, but serviced plots will need state infrastructure spending first.",
+   "figure": "6,531.69 feddans",
+   "category": "policy",
+   "sectors": [
+    "industrial land"
+   ],
+   "source": "Ahram Online",
+   "url": "https://english.ahram.org.eg/News/586574.aspx",
+   "addedAt": "2026-12-26"
   },
   {
    "id": "n-ad66a73f7d76",
