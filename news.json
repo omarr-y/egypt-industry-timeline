@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-26",
- "count": 477,
+ "updated": "2026-12-27",
+ "count": 480,
  "items": [
+  {
+   "id": "n-11e3f04f2b03",
+   "date": "2026-12-27",
+   "title": "Third mining round awards 12 gold, phosphate and kaolin blocks",
+   "summary": "The mining authority awarded 12 more blocks (3 gold, 2 phosphate, 7 kaolin) to six new investors in its third open-sector round, taking the total to 65; Canada's Brunswick Exploration took all three gold blocks. Investment values were not disclosed, but kaolin and phosphate blocks feed local ceramics, cement and fertiliser value chains and future royalty revenue.",
+   "figure": "12 blocks (65 total)",
+   "category": "policy",
+   "sectors": [
+    "mining",
+    "ceramics",
+    "fertilisers"
+   ],
+   "source": "Enterprise",
+   "url": "https://enterpriseam.com/egypt/2026/12/27/mining-authority-awards-12-more-blocks-to-six-investors-seven-of-them-for-kaolin/",
+   "addedAt": "2026-12-27"
+  },
   {
    "id": "n-f44cd3cb5c12",
    "date": "2026-12-24",
@@ -73,6 +89,20 @@
    "source": "Ahram Online",
    "url": "https://english.ahram.org.eg/News/586574.aspx",
    "addedAt": "2026-12-26"
+  },
+  {
+   "id": "n-b0e23026cc7d",
+   "date": "2026-12-23",
+   "title": "State plans EGP 50bn NUCA property fund for H1 2027",
+   "summary": "Egypt plans to launch a government-backed real estate investment fund in H1 2027 after preliminarily identifying NUCA assets worth about EGP 50bn ($921mn), possibly rising to EGP 80bn, including New Alamein towers and New Capital CBD properties (per an official cited by Asharq Business). It would monetise state housing-authority assets, a non-tax source of financing for NUCA's urban spending.",
+   "figure": "EGP 50bn assets",
+   "category": "construction",
+   "sectors": [
+    "real estate"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/realestate/2026/12/23/egypt-eyes-egp50bn-state-backed-property-fund-for-2027-assets-seen-up-to-egp80bn/",
+   "addedAt": "2026-12-27"
   },
   {
    "id": "n-ad66a73f7d76",
@@ -206,6 +236,20 @@
    "source": "EnterpriseAM",
    "url": "https://enterpriseam.com/egypt/2026/12/22/russian-industrial-zone-has-its-first-two-tenants-but-what-they-have-signed-is-a-site-study/",
    "addedAt": "2026-12-23"
+  },
+  {
+   "id": "n-649ddaa7afff",
+   "date": "2026-12-22",
+   "title": "Pharma exports reach $1.155bn in January–October 2026",
+   "summary": "Exports of medicines and medical supplies hit $1.155bn in the first ten months of 2026, with 17+ firms entering 47 new markets, and the drug authority expects the domestic market to close 2026 at about EGP 466bn (+10.4%). The cabinet also heard that FY2027/28 drug procurement budgeting assumes a 10% rise over FY2025/26 actual consumption.",
+   "figure": "$1.155bn",
+   "category": "trade",
+   "sectors": [
+    "pharmaceuticals"
+   ],
+   "source": "Amwal Al Ghad",
+   "url": "https://amwalalghad.com/2026/12/22/%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-1-155-%d9%85%d9%84%d9%8a%d8%a7%d8%b1-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d8%a5%d8%ac%d9%85%d8%a7%d9%84%d9%8a-%d8%a7%d9%84%d8%b5%d8%a7/",
+   "addedAt": "2026-12-27"
   },
   {
    "id": "n-601d37d30d22",
