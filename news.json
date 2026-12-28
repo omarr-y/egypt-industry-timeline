@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27",
- "count": 480,
+ "updated": "2026-12-28",
+ "count": 483,
  "items": [
   {
    "id": "n-11e3f04f2b03",
@@ -17,6 +17,35 @@
    "source": "Enterprise",
    "url": "https://enterpriseam.com/egypt/2026/12/27/mining-authority-awards-12-more-blocks-to-six-investors-seven-of-them-for-kaolin/",
    "addedAt": "2026-12-27"
+  },
+  {
+   "id": "n-f44c5cbc45fa",
+   "date": "2026-12-25",
+   "title": "Expat dollar housing offer extended, about 4,000 units",
+   "summary": "Registration and dollar transfers for the third 'Your Home in Egypt' offering to expatriates, about 4,000 units across new cities, were extended to 31 January 2027, with a $10,000 booking deposit per unit. Payment goes to NUCA's account at the CBE, so it brings FX revenue to the state's main land developer.",
+   "figure": "~4,000 units; $10k deposit",
+   "category": "construction",
+   "sectors": [
+    "housing",
+    "real estate"
+   ],
+   "source": "Ahram Online",
+   "url": "https://english.ahram.org.eg/News/586697.aspx",
+   "addedAt": "2026-12-28"
+  },
+  {
+   "id": "n-4e109f72c9c5",
+   "date": "2026-12-25",
+   "title": "Egypt Exports initiative brings 99 first-time exporters abroad",
+   "summary": "Investment Minister Farid said the 'Egypt Exports' initiative helped 99 companies export 112 products for the first time over the past three to four months. It's a small broadening of the exporter base that Export Development Fund support is meant to deliver.",
+   "figure": "99 new exporters",
+   "category": "trade",
+   "sectors": [
+    "exports"
+   ],
+   "source": "Ahram Online",
+   "url": "https://english.ahram.org.eg/News/586683.aspx",
+   "addedAt": "2026-12-28"
   },
   {
    "id": "n-f44cd3cb5c12",
@@ -60,6 +89,20 @@
    "source": "EnterpriseAM",
    "url": "https://enterpriseam.com/egypt/2026/12/24/titan-egypt-to-burn-suez-canal-ship-waste-as-fuel-in-its-cement-kilns/",
    "addedAt": "2026-12-25"
+  },
+  {
+   "id": "n-73e2dab15413",
+   "date": "2026-12-24",
+   "title": "NUCA moves investment-project planning approvals online from February 2027",
+   "summary": "The NUCA board approved issuing ministerial planning and subdivision decisions for investment projects electronically from 1 February 2027, along with an online lookup of land decisions. Requests filed before then stay on paper. Faster approvals could ease developer permit delays.",
+   "figure": "1 Feb 2027 start",
+   "category": "construction",
+   "sectors": [
+    "real estate"
+   ],
+   "source": "Masrawy",
+   "url": "https://www.masrawy.com/news/realestate-news/details/2026/12/24/3098734/الإسكان-تبدأ-إصدار-القرارات-الوزارية-للمشروعات-الاستثمارية-إلكتروني-ا-فبراير",
+   "addedAt": "2026-12-28"
   },
   {
    "id": "n-3beb2c1d452d",
