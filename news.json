@@ -1,7 +1,54 @@
 {
- "updated": "2026-12-28",
- "count": 483,
+ "updated": "2026-12-29",
+ "count": 487,
  "items": [
+  {
+   "id": "n-c85ed64490fa",
+   "date": "2026-12-28",
+   "title": "Parliament urges hedging fund to cap 2027 factory gas prices",
+   "summary": "The House Industry Committee asked the petroleum and finance ministries and the CBE to fund gas price hedging for factories, as the petroleum minister put the gas import bill at about $2.4bn a month. Hedging costs would fall on the budget or the CBE, and factory gas pricing for 2027 stays unsettled.",
+   "figure": "$2.4bn/month gas imports",
+   "category": "policy",
+   "sectors": [
+    "energy",
+    "steel",
+    "fertilisers"
+   ],
+   "source": "The Rio Times",
+   "url": "https://www.riotimesonline.com/egypt-parliament-factory-gas-plan-2027/",
+   "addedAt": "2026-12-29"
+  },
+  {
+   "id": "n-c467ea0ddc30",
+   "date": "2026-12-28",
+   "title": "Keheilan invests in EVRaid to scale local EV battery packs",
+   "summary": "Keheilan Asset Management made an undisclosed investment in EVRaid, which makes EV battery packs in Abu Rawash with about 40% local components and over 700 packs in use. It is a small step toward localising EV supply chains.",
+   "figure": "40% local content",
+   "category": "investment",
+   "sectors": [
+    "automotive",
+    "batteries"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/industry/2026/12/28/keheilan-invests-in-egypts-evraid-to-expand-local-ev-battery-manufacturing/",
+   "addedAt": "2026-12-29"
+  },
+  {
+   "id": "n-582361a4b710",
+   "date": "2026-12-28",
+   "title": "Petroleum ministry maps eight phosphate projects worth over $7.6bn",
+   "summary": "The ministry listed eight phosphate processing projects worth over $7.6bn, including Abu Tartour's $658mn phosphoric acid complex, Indorama's $525mn Sokhna plant and a proposed $2bn Xingfa complex. It targets raising mining's GDP share from under 1% to about 6%, with export and royalty upside.",
+   "figure": "$7.6bn",
+   "category": "investment",
+   "sectors": [
+    "phosphate",
+    "fertilisers",
+    "chemicals"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/mining/2026/12/28/egypt-outlines-7-6bn-phosphate-investment-pipeline-across-eight-industrial-projects/",
+   "addedAt": "2026-12-29"
+  },
   {
    "id": "n-11e3f04f2b03",
    "date": "2026-12-27",
@@ -17,6 +64,20 @@
    "source": "Enterprise",
    "url": "https://enterpriseam.com/egypt/2026/12/27/mining-authority-awards-12-more-blocks-to-six-investors-seven-of-them-for-kaolin/",
    "addedAt": "2026-12-27"
+  },
+  {
+   "id": "n-e8a11cab3c54",
+   "date": "2026-12-26",
+   "title": "Hassan Allam joins consortium for $26bn Damascus Gateway project",
+   "summary": "Egypt's Hassan Allam Holding, with Qatar's Assets Group and Turkey's FTG Development, was picked for the $26bn Damascus Gateway reconstruction over 10 years. It opens a large export market for Egyptian contractors and building materials.",
+   "figure": "$26bn",
+   "category": "construction",
+   "sectors": [
+    "contractors"
+   ],
+   "source": "The National",
+   "url": "https://www.thenationalnews.com/business/property/2026/12/26/companies-from-qatar-turkey-and-egypt-to-build-26bn-damascus-gateway-project/",
+   "addedAt": "2026-12-29"
   },
   {
    "id": "n-f44c5cbc45fa",
