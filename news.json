@@ -1,7 +1,110 @@
 {
- "updated": "2026-12-29",
- "count": 487,
+ "updated": "2026-12-30",
+ "count": 495,
  "items": [
+  {
+   "id": "n-dcda94588faf",
+   "date": "2026-12-30",
+   "title": "Special investment incentives window extended to October 2029",
+   "summary": "Cabinet decision 102 of 2026 (Gazette, 23 December) gives projects until 28 October 2029 to qualify for the tax deduction of 50% of investment costs in Zone A and 30% in Zone B, capped at 80% of paid-in capital. It is the third and last extension the Investment Law allows, keeping a tax expenditure open for industrial projects.",
+   "figure": "to 28 Oct 2029",
+   "category": "policy",
+   "sectors": [
+    "investment incentives",
+    "tax"
+   ],
+   "source": "EnterpriseAM",
+   "url": "https://enterpriseam.com/egypt/issues/egypt-offers-syria-factories-and-machines-for-its-crops-workshops-and-land/",
+   "addedAt": "2026-12-30"
+  },
+  {
+   "id": "n-942263090698",
+   "date": "2026-12-30",
+   "title": "Egypt pitches shared production model to Syria as trade tops $533m",
+   "summary": "At the Damascus business forum, the industry minister proposed pairing Egyptian yarn, machinery and food-processing equipment with Syrian workshops and crops. Egypt–Syria trade reached $533.2m in 2025 (up 41%), with Egyptian exports at $422.9m, a growing outlet for manufacturers and contractors.",
+   "figure": "$533.2m",
+   "category": "trade",
+   "sectors": [
+    "textiles",
+    "food processing",
+    "machinery"
+   ],
+   "source": "EnterpriseAM",
+   "url": "https://enterpriseam.com/egypt/2026/12/30/egypt-offers-syria-capacity-not-cash-factories-and-machines-for-crops-and-workshops/",
+   "addedAt": "2026-12-30"
+  },
+  {
+   "id": "n-eb14d9f8c82b",
+   "date": "2026-12-29",
+   "title": "October car sales up 27.2%, imports take 58% of passenger cars",
+   "summary": "AMIC data show vehicle sales rose 27.2% y-o-y to 20.7k in October, but fully built imports made up 58.3% of passenger cars and year-to-date imports grew 39.2% against 5.7% for local assembly. Demand is leaking to imports, which weighs on local assembly and on the trade balance.",
+   "figure": "+27.2% y/y",
+   "category": "investment",
+   "sectors": [
+    "automotive"
+   ],
+   "source": "EnterpriseAM",
+   "url": "https://enterpriseam.com/egypt/2026/12/29/car-sales-in-egypt-surged-in-october-but-industry-figures-might-mask-how-fast/",
+   "addedAt": "2026-12-30"
+  },
+  {
+   "id": "n-bc1730184644",
+   "date": "2026-12-29",
+   "title": "Mortgage finance up 39.8% to EGP 45.4bn in ten months",
+   "summary": "FRA data show non-bank mortgage finance reached EGP 45.4bn in January–October 2026, with the outstanding balance at EGP 71.5bn and October lending of EGP 3.5bn. Fast credit growth supports housing demand but remains small next to developers' instalment sales.",
+   "figure": "EGP 45.4bn",
+   "category": "construction",
+   "sectors": [
+    "real estate",
+    "mortgage finance"
+   ],
+   "source": "The Middle East Observer",
+   "url": "https://meobserver.news/economy/2026/12/29/egypts-non-bank-finance-expands-as-capital-market-issuances-fall-30/",
+   "addedAt": "2026-12-30"
+  },
+  {
+   "id": "n-a50862f3cc51",
+   "date": "2026-12-29",
+   "title": "Indorama signs ~$1bn phosphate fertiliser expansion in Sokhna",
+   "summary": "Indorama Egypt Fertilizers signed a contract with SCZone to expand its Sokhna complex to 1.05m sqm, with phase one targeting 600k t/yr of phosphate fertilisers, 320k t of phosphoric acid and 1.03m t of sulphuric acid by Q3 2029. All output is for export, worth up to $300m a year in FX earnings.",
+   "figure": "~$1bn",
+   "category": "investment",
+   "sectors": [
+    "fertilisers",
+    "chemicals"
+   ],
+   "source": "Afreeque (citing Vetogate)",
+   "url": "https://afreeque.com/en/news/one-billion-dollars-to-expand-a-fertiliser-plant-in-egypt",
+   "addedAt": "2026-12-30"
+  },
+  {
+   "id": "n-284f41e28ef8",
+   "date": "2026-12-29",
+   "title": "IDA withdraws idle industrial plots in New October and New Damietta",
+   "summary": "The Industrial Development Authority withdrew several industrial plot allocations in New 6th of October and New Damietta after investors missed construction and operating deadlines despite extensions. The campaign aims to recycle idle state land to serious investors as the relief window ends on 31 December.",
+   "figure": "",
+   "category": "policy",
+   "sectors": [
+    "industrial land"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/29/egypt-withdraws-industrial-land-allocations-in-new-6th-of-october-new-damietta/",
+   "addedAt": "2026-12-30"
+  },
+  {
+   "id": "n-155b8f348428",
+   "date": "2026-12-29",
+   "title": "CBE issues amended rules for EGP 30bn priority-industry loan scheme",
+   "summary": "The CBE told banks to apply the Cabinet's amendments: EGP 30bn split equally between machinery and working capital, caps of EGP 200m per client and EGP 250m with related parties, and eligibility once a project is 60% built. The interest subsidy is a direct budget cost that grows as working-capital lending takes off.",
+   "figure": "EGP 30bn",
+   "category": "policy",
+   "sectors": [
+    "industrial finance"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/29/cbe-amends-financing-initiative-for-priority-industrial-sectors/",
+   "addedAt": "2026-12-30"
+  },
   {
    "id": "n-c85ed64490fa",
    "date": "2026-12-28",
@@ -48,6 +151,23 @@
    "source": "The Middle East Observer",
    "url": "https://meobserver.news/mining/2026/12/28/egypt-outlines-7-6bn-phosphate-investment-pipeline-across-eight-industrial-projects/",
    "addedAt": "2026-12-29"
+  },
+  {
+   "id": "n-1f96abafa056",
+   "date": "2026-12-28",
+   "title": "Industrial production index falls 7.6% in October 2026",
+   "summary": "CAPMAS's preliminary manufacturing and extractive index (ex-oil) fell to 123.46 in October from 133.68 in September, led by a 29.7% drop in beverages, while garments rose 6.6% on exports and electrical appliances 8.8%. A sharp monthly drop that weighs on Q2 FY2026/27 manufacturing growth and related tax receipts.",
+   "figure": "-7.6% m/m",
+   "category": "pmi",
+   "sectors": [
+    "manufacturing",
+    "garments",
+    "beverages",
+    "electrical appliances"
+   ],
+   "source": "Maspero (citing MENA/CAPMAS)",
+   "url": "https://www.maspero.eg/economy/2026/12/28/1017955/%d8%a7%d9%84%d8%a5%d8%ad%d8%b5%d8%a7%d8%a1-%d8%a7%d9%86%d8%ae%d9%81%d8%a7%d8%b6-%d8%a7%d9%84%d8%b1%d9%82%d9%85-%d8%a7%d9%84%d9%82%d9%8a%d8%a7%d8%b3%d9%8a-%d9%84%d9%84%d8%b5%d9%86%d8%a7%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%ad%d9%88%d9%8a%d9%84%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%ae%d8%b1%d8%a7%d8%ac%d9%8a%d8%a9-7.6-%d8%ae%d9%84%d8%a7%d9%84-%d8%a3%d9%83%d8%aa%d9%88%d8%a8%d8%b1",
+   "addedAt": "2026-12-30"
   },
   {
    "id": "n-11e3f04f2b03",
