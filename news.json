@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30",
- "count": 495,
+ "updated": "2026-12-31",
+ "count": 501,
  "items": [
   {
    "id": "n-dcda94588faf",
@@ -18,6 +18,36 @@
    "addedAt": "2026-12-30"
   },
   {
+   "id": "n-b77c70fcfc76",
+   "date": "2026-12-30",
+   "title": "Cabinet reviews seven new public free zones targeting $7.2bn",
+   "summary": "Cabinet reviewed seven new public free zones (New Alamein, New Borg El Arab, New October, New Sohag, New Beni Suef, New Aswan, Capital Gardens) over 997.3 feddans, targeting 502 industrial projects, about $7.2bn of investment and nearly 98,000 jobs. Free-zone projects sit largely outside the regular tax net, so the export and job gains come with limited direct revenue.",
+   "figure": "$7.2bn",
+   "category": "investment",
+   "sectors": [
+    "free zones",
+    "manufacturing"
+   ],
+   "source": "Daily News Egypt (via MENAFN)",
+   "url": "https://menafn.com/1112182134/Cabinet-Reviews-Seven-New-Free-Zones-Targeting-72Bn-In-Investment",
+   "addedAt": "2026-12-31"
+  },
+  {
+   "id": "n-942de91926ad",
+   "date": "2026-12-30",
+   "title": "Customs law amendments cut late-duty surcharge, allow input instalments",
+   "summary": "Parliament-approved Customs Law amendments cut the monthly additional tax on unpaid duties from 1.5% to 1%, allow factories to pay duty on imported inputs in instalments over up to one year, and extend temporary admission to four years from 2.5. Lowers manufacturers' working-capital costs but defers and trims some customs revenue.",
+   "figure": "1.5% → 1% monthly surcharge",
+   "category": "policy",
+   "sectors": [
+    "manufacturing",
+    "customs"
+   ],
+   "source": "Ahram Online",
+   "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=587025",
+   "addedAt": "2026-12-31"
+  },
+  {
    "id": "n-942263090698",
    "date": "2026-12-30",
    "title": "Egypt pitches shared production model to Syria as trade tops $533m",
@@ -32,6 +62,34 @@
    "source": "EnterpriseAM",
    "url": "https://enterpriseam.com/egypt/2026/12/30/egypt-offers-syria-capacity-not-cash-factories-and-machines-for-crops-and-workshops/",
    "addedAt": "2026-12-30"
+  },
+  {
+   "id": "n-699c1a4321be",
+   "date": "2026-12-30",
+   "title": "IDA gives factories three fee-free months to regularise land, licences",
+   "summary": "The Industrial Development Authority granted a three-month window, free of standard fees, to regularise previously allocated industrial land and amend building licences for added areas, with minimum construction ratios of 25% (pre-July 2007 plots) or 40%. Aims to bring partly built industrial land into use without new fiscal cost beyond forgone fees.",
+   "figure": "3 months",
+   "category": "policy",
+   "sectors": [
+    "industrial land"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/30/egypt-grants-industrial-projects-three-month-grace-period-to-regularise-building-licences/",
+   "addedAt": "2026-12-31"
+  },
+  {
+   "id": "n-5dd522074c86",
+   "date": "2026-12-30",
+   "title": "Developers end 2026 with slower collections and delivery backlog",
+   "summary": "EnterpriseAM's year-end review finds collections often below 50% of unit prices by year four on long plans, TMG holding EGP 180.4bn in deferred checks, and six listed developers raising EGP 52.2bn in bank facilities. Weak cash flow raises delivery risk on off-plan sales, a contingent pressure on NUCA partnerships and the state.",
+   "figure": "EGP 180.4bn",
+   "category": "construction",
+   "sectors": [
+    "real estate"
+   ],
+   "source": "EnterpriseAM",
+   "url": "https://enterpriseam.com/egypt/hardhats/egypts-developers-end-2026-with-homes-sold-and-still-to-build-as-buyers-pay-more-slowly/",
+   "addedAt": "2026-12-31"
   },
   {
    "id": "n-eb14d9f8c82b",
@@ -137,6 +195,21 @@
    "addedAt": "2026-12-29"
   },
   {
+   "id": "n-bb3598e9205a",
+   "date": "2026-12-28",
+   "title": "Sky Investments builds East Port Said mill to export finished cement",
+   "summary": "Sky Investments is adding a cement grinding mill at its East Port Said quay, part of a $500m three-year plan, with two 40k-ton silos starting mid-January 2027. Comes as cement exports are expected to fall about 25% in 2026 (9M: 7.78mn t cement, 4.82mn t clinker), so the move targets higher-value finished-cement exports to Europe and the US.",
+   "figure": "$500m",
+   "category": "investment",
+   "sectors": [
+    "cement",
+    "logistics"
+   ],
+   "source": "EnterpriseAM",
+   "url": "https://enterpriseam.com/egypt/2026/12/28/sky-investments-building-east-port-said-mill-to-export-finished-cement/",
+   "addedAt": "2026-12-31"
+  },
+  {
    "id": "n-582361a4b710",
    "date": "2026-12-28",
    "title": "Petroleum ministry maps eight phosphate projects worth over $7.6bn",
@@ -198,6 +271,20 @@
    "source": "The National",
    "url": "https://www.thenationalnews.com/business/property/2026/12/26/companies-from-qatar-turkey-and-egypt-to-build-26bn-damascus-gateway-project/",
    "addedAt": "2026-12-29"
+  },
+  {
+   "id": "n-9dceb07216fc",
+   "date": "2026-12-26",
+   "title": "Egypt targets 30 million locally made phones a year by 2030",
+   "summary": "The ICT minister set a target of 30mn phones a year by 2030 under the 2027–2030 Economic Transformation Programme, up from about 12mn now, with local content rising from 40% to over 60% and roughly 10–12mn units exported. Output still missed the 15mn target set for 2026.",
+   "figure": "12mn → 30mn units",
+   "category": "policy",
+   "sectors": [
+    "electronics"
+   ],
+   "source": "Egyptian Streets",
+   "url": "https://egyptianstreets.com/2026/12/26/egypt-30-million-mobile-phones-production-2030/",
+   "addedAt": "2026-12-31"
   },
   {
    "id": "n-f44c5cbc45fa",
