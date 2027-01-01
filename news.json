@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31",
- "count": 501,
+ "updated": "2027-01-01",
+ "count": 506,
  "items": [
   {
    "id": "n-dcda94588faf",
@@ -78,6 +78,21 @@
    "addedAt": "2026-12-31"
   },
   {
+   "id": "n-6539bf59b514",
+   "date": "2026-12-30",
+   "title": "Shandong Link signs $407.7m tyre-filler plant in Sokhna",
+   "summary": "Lianke Egypt, the local arm of China's Shandong Link, signed a self-financed $407.7m SCZone contract for a plant making about 100k tons each of carbon black and silica a year, with phase one costing $147.5m. It deepens the Sokhna tyre supply chain being built around the new Chinese tyre plants.",
+   "figure": "$407.7m",
+   "category": "investment",
+   "sectors": [
+    "chemicals",
+    "tyres"
+   ],
+   "source": "EnterpriseAM",
+   "url": "https://enterpriseam.com/egypt/2026/12/30/chinas-shandong-link-to-build-usd-407-7-mn-tire-filler-plant-in-sokhna/",
+   "addedAt": "2027-01-01"
+  },
+  {
    "id": "n-5dd522074c86",
    "date": "2026-12-30",
    "title": "Developers end 2026 with slower collections and delivery backlog",
@@ -90,6 +105,21 @@
    "source": "EnterpriseAM",
    "url": "https://enterpriseam.com/egypt/hardhats/egypts-developers-end-2026-with-homes-sold-and-still-to-build-as-buyers-pay-more-slowly/",
    "addedAt": "2026-12-31"
+  },
+  {
+   "id": "n-4e565fd99177",
+   "date": "2026-12-30",
+   "title": "NUCA cuts new-city housing instalment interest to 10% for 2027",
+   "summary": "The NUCA board set a fixed 10% annual rate on outstanding instalments for luxury and middle-income units in new cities contracted or allocated during 2027, replacing a rate linked to the CBE rate. It lowers the state developer's interest income but is meant to support demand while property sales slow.",
+   "figure": "10%",
+   "category": "construction",
+   "sectors": [
+    "housing",
+    "real estate"
+   ],
+   "source": "Invest-Gate",
+   "url": "https://invest-gate.me/news/egypt-cuts-interest-rate-on-housing-installments-in-new-cities-to-10-for-one-year/",
+   "addedAt": "2027-01-01"
   },
   {
    "id": "n-eb14d9f8c82b",
@@ -162,6 +192,20 @@
    "source": "Daily News Egypt",
    "url": "https://dailynewsegypt.com/2026/12/29/cbe-amends-financing-initiative-for-priority-industrial-sectors/",
    "addedAt": "2026-12-30"
+  },
+  {
+   "id": "n-cad2ffc4a7bf",
+   "date": "2026-12-28",
+   "title": "Billet safeguard exempts 150,993 tons from developing countries",
+   "summary": "Egypt published the developing-country exemption from its billet safeguard duty (now 12% or at least $64/t): 120 countries can ship up to 150,993 tons in total, capped at 50,331 tons each, until 13 September 2027. China, Ukraine and Russia are excluded, so market sources expect little effect on import volumes or customs revenue.",
+   "figure": "150,993 t",
+   "category": "trade",
+   "sectors": [
+    "steel"
+   ],
+   "source": "SteelOrbis",
+   "url": "https://www.steelorbis.com/steel-news/latest-news/egypt-explains-billet-safeguard-exemptions-no-significant-effect-on-imports-expected-1500884.htm",
+   "addedAt": "2027-01-01"
   },
   {
    "id": "n-c85ed64490fa",
@@ -259,6 +303,20 @@
    "addedAt": "2026-12-27"
   },
   {
+   "id": "n-10cb19cfa6ae",
+   "date": "2026-12-27",
+   "title": "Developers warn 12-15 year instalment plans strain their finances",
+   "summary": "Developers report instalment plans stretching to 12, 15 or more years, while Madinet Masr's chief says mortgages cover no more than 2% of property sales. Developers are financing construction ahead of collections, which raises delivery risk and pushes them toward bank and mortgage financing.",
+   "figure": "<2% mortgage share",
+   "category": "construction",
+   "sectors": [
+    "real estate"
+   ],
+   "source": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/27/egypts-extended-property-instalment-plans-expose-developers-to-growing-financial-risks/",
+   "addedAt": "2027-01-01"
+  },
+  {
    "id": "n-e8a11cab3c54",
    "date": "2026-12-26",
    "title": "Hassan Allam joins consortium for $26bn Damascus Gateway project",
@@ -329,6 +387,21 @@
    "source": "Egyptian Gazette",
    "url": "https://egyptian-gazette.com/egypt/state-to-continue-shouldering-main-burden-of-subsidised-energy-for-citizens-factories/",
    "addedAt": "2026-12-26"
+  },
+  {
+   "id": "n-d29705d0ca0e",
+   "date": "2026-12-24",
+   "title": "NUCA gives dollar land buyers 30 more days for down payments",
+   "summary": "The NUCA board granted a further 30-day grace period to companies allocated land against US dollar transfers from abroad (decisions from board meetings 203 to 218), with remaining payments at the exchange rate on the deposit date. It aims to keep FX-denominated land sales, a source of foreign currency, from falling through.",
+   "figure": "30 days",
+   "category": "construction",
+   "sectors": [
+    "real estate",
+    "land"
+   ],
+   "source": "Invest-Gate",
+   "url": "https://invest-gate.me/news/egypt-grants-companies-additional-30-days-to-complete-down-payments-for-land-plots-paid-for-in-us-dollars-from-abroad/",
+   "addedAt": "2027-01-01"
   },
   {
    "id": "n-c206f0e5e6a6",
